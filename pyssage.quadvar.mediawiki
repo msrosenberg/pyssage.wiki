@@ -1,0 +1,37 @@
+{|
+|-
+! Function
+! Description
+|-
+| [[pyssage.quadvar.five_qv|fiveqv]]
+| Pentuplet Quadrat Variance (2D)
+|-
+| [[pyssage.quadvar.four_tlqv|four_tlqv]]
+| Four-term Quadrat Variance Analysis (2D)
+|-
+| [[pyssage.quadvar.nine_tlqv|nine_tlqv]] 
+| Nine-term Quadrat Variance Analysis (2D)
+|-
+| [[pyssage.quadvar.pqv|pqv]]
+| Paired Quadrat Variance Analysis (1D)
+|-
+| [[pyssage.quadvar.quadrat_variance_randomization|quadrat_variance_randomization]]
+| Perform a permutation randomization test with any 1D quadrat variance analysis
+|-
+| [[pyssage.quadvar.three_nlv|three_nlv]]
+| Three-term New Local Variance Analysis (1D)
+|-
+| [[pyssage.quadvar.three_tlqv|three_tlqv]]
+| Three-term Local Quadrat Variance Analysis (1D)
+|-
+| [[pyssage.quadvar.tqv|tqv]]
+| Triplet Quadrat Variance (1D)
+|-
+| [[pyssage.quadvar.ttlqv|ttlqv]]
+| Two-term Local Quadrat Variance Analysis (1D)
+|-
+| [[pyssage.quadvar.two_nlv|two_nlv]]
+| Two-term New Local Variance Analysis (1D)
+|}
+
+
