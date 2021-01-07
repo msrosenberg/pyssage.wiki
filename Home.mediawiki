@@ -7,7 +7,7 @@
 ! Module
 ! Description
 |-
-| [[quadvar]]
+| [[pyssage.quadvar|quadvar]]
 | Quadrat Variance Analyses
 |}
 
