@@ -4,10 +4,10 @@
 
 {|
 |-
-! Module
+! Submodules
 ! Description
 |-
-| [[pyssage.quadvar|quadvar]]
+| [[pyssage.quadvar]]
 | Quadrat Variance Analyses
 |}
 
