@@ -5,8 +5,7 @@
 Galiano (1982) proposed a pair of methods (a two-term and a three-term method) for detecting the patch size rather 
 than the scale of pattern. These methods calculate the average size of either gaps or patches (whichever is 
 smaller); the previously described quadrat variance methods average across both gaps and patches (Dale 1999). 
-Galiano’s methods, known as New Local Variance (NLV), are closely related to TTLQV and 3TLQV. The NLVs calculate 
-the differences among neighboring TTLQV (or 3TLQV) blocks. The variance for the two-term version of NLV is
+Galiano’s methods, known as New Local Variance (NLV), are closely related to [[pyssage.quadvar.ttlqv|TTLQV]] and [[pyssage.quadvar.three_tlqv||3TLQV]]. The NLVs calculate the differences among neighboring TTLQV (or 3TLQV) blocks. The variance for the two-term version of NLV is
 
 <img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+V_%7BN2%7D%5Cleft%28b%5Cright%29+%3D+%5Cfrac%7B%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5E%7Bn_x+-2b%7D+%5Cleft%7C+%5Cleft%28%5Cdisplaystyle%5Csum_%7Bj%3Di%7D%5E%7Bi%2Bb-1%7Dd_j+-+%5Cdisplaystyle%5Csum_%7Bj%3Di%2Bb%7D%5E%7Bi%2B2b-1%7Dd_j%5Cright%29%5E2+-+%5Cleft%28%5Cdisplaystyle%5Csum_%7Bj%3Di%2B1%7D%5E%7Bi%2Bb%7Dd_j+-+%5Cdisplaystyle%5Csum_%7Bj%3Di%2Bb%2B1%7D%5E%7Bi%2B2b%7Dd_j%5Cright%29%5E2+%5Cright%7C+%7D%7B2b%5Cleft%28n_x+-+2b%5Cright%29%7D" alt="V_{N2}\left(b\right) = \frac{\displaystyle\sum_{i=1}^{n_x -2b} \left| \left(\displaystyle\sum_{j=i}^{i+b-1}d_j - \displaystyle\sum_{j=i+b}^{i+2b-1}d_j\right)^2 - \left(\displaystyle\sum_{j=i+1}^{i+2b}d_j - \displaystyle\sum_{j=i+b+1}^{i+2b}d_j\right)^2 \right| }{2b\left(n_x - 2b\right)}">
 
