@@ -1,9 +1,5 @@
 [[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.ttlqv
-
-```
-ttlqv(transect: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1, 
-      wrap: bool = False, unit_scale: Number = 1)
-```
+=Two-Term Local Quadrat Variance (TTLQV)=
 
 Originally developed by Hill (1973), TTLQV essentially calculates the mean square difference between adjacent blocks 
 for each scale. 
@@ -14,6 +10,12 @@ The variance at block size (scale) ''b'' is
 
 The value in one block of width ''b'' is contrasted against the value in the following block, also of width ''b''. The 
 scale at which the variance peaks is interpreted as the scale of the pattern being investigated.
+
+==Usage==
+```
+ttlqv(transect: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1, 
+      wrap: bool = False, unit_scale: Number = 1)
+```
 
 {|
 |-
@@ -40,5 +42,5 @@ scale at which the variance peaks is interpreted as the scale of the pattern bei
 | A two-column numpy.ndarray, with the first column containing the scaled block size and the second the calculated variance.
 |}
 
-===References===
+==References==
 * Hill, M.O. (1973) The intensity of spatial pattern in plant communities. ''Journal of Ecology'' 61:225-235.
