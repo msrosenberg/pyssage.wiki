@@ -1,4 +1,4 @@
-[[pyssage]] » pyssage.quadvar
+[[home|pyssage]] » pyssage.quadvar
 
 =Quadrat Variance Analyses=
 
