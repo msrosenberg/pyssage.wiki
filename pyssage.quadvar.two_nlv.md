@@ -1,6 +1,5 @@
 [[home|pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.two_nlv
 
-
 =Two-Term New Local Variance (2NLV)=
 
 Galiano (1982) proposed a pair of methods (a two-term and a three-term method) for detecting the patch size rather 
@@ -43,4 +42,6 @@ two_nlv(transect: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 
 |}
 
 ==References==
+* Dale, M.R T. (1999) *Spatial Pattern Analysis in Plant Ecology.* Cambridge: Cambridge University Press.
+
 * Galiano, E.F. (1982) Détection et mesure de l'hétérogénéité spatiale des espèces dans les pâturages. ''Acta  OEcologia / OEcologia Plantarum'' 3:269-278.
