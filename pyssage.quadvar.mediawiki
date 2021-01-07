@@ -1,3 +1,5 @@
+[[pyssage]] » pyssage.quadvar
+
 =Quadrat Variance Analyses=
 
 {|
