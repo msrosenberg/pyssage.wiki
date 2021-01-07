@@ -1,4 +1,6 @@
 [[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.ttlqv
+
+
 =Two-Term Local Quadrat Variance (TTLQV)=
 
 Originally developed by Hill (1973), TTLQV essentially calculates the mean square difference between adjacent blocks 
