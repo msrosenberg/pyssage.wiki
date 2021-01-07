@@ -14,7 +14,7 @@ The scale at which the variance peaks is interpreted as the scale of the pattern
 
 ==Usage==
 
-```
+```python
 three_tlqv(transect: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1,
            wrap: bool = False, unit_scale: Number = 1)
 ```
