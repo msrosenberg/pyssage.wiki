@@ -1,3 +1,5 @@
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.three_tlqv
+
 ```
 three_tlqv(transect: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1,
            wrap: bool = False, unit_scale: Number = 1)
