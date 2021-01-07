@@ -3,8 +3,7 @@
 =Triplet Quadrat Variance (tQV)=
 
 Dale (1999) proposed a variation of paired quadrat variance called Triplet Quadrat Variance (tQV). This method is 
-akin to PQV in the way 3TLQV is akin to TTLQV. Rather than looking at pairs separated by a set distance as in PQV, 
-tQV examines triplets. 
+akin to [[pyssage.quadvar.pqv|PQV]] in the way [[pyssage.quadvar.three_tlqv|3TLQV]] is akin to [[pyssage.quadvar.ttlqv|TTLQV]. Rather than looking at pairs separated by a set distance as in PQV, tQV examines triplets. 
 
 The formula for tQV is
 
