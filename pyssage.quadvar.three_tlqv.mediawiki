@@ -2,7 +2,7 @@
 
 =Three-Term Local Quadrat Variance (3TLQV)=
 
-Originally developed by Hill (1973), 3TLQV is similar to TTLQV, except that it is based on three blocks, rather than 
+Originally developed by Hill (1973), 3TLQV is similar to [[pyssage.quadvar.ttlqv|TTLQV]], except that it is based on three blocks, rather than 
 two. This method looks at the squared difference between the sum of the first and third blocks and twice the 
 second block (the second block is multiplied by two so that the expected value if all blocks were equal is zero). 
 
