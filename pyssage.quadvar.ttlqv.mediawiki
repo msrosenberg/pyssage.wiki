@@ -12,7 +12,7 @@ The value in one block of width ''b'' is contrasted against the value in the fol
 scale at which the variance peaks is interpreted as the scale of the pattern being investigated.
 
 ==Usage==
-```
+```python
 ttlqv(transect: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1, 
       wrap: bool = False, unit_scale: Number = 1)
 ```
