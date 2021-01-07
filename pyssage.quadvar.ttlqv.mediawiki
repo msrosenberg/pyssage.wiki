@@ -37,3 +37,6 @@ scale at which the variance peaks is interpreted as the scale of the pattern bei
 ! Returns:
 | A two-column numpy.ndarray, with the first column containing the scaled block size and the second the calculated variance.
 |}
+
+===References===
+* Hill, M.O. (1973) The intensity of spatial pattern in plant communities. ''Journal of Ecology'' 61:225-235.
