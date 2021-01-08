@@ -37,4 +37,5 @@
 | Utilities
 |}
 
-
+==Dependencies==
+pyssage uses '''numpy''' as a fundamental data store; the primary input to most analytical functions is one or more numpy arrays. Some of the analyses use '''scipy''' for determining statistical distributions. If used, the graphical submodule requires '''matplotlib''' for producing images.
