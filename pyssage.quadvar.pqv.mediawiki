@@ -1,4 +1,4 @@
-[[home|pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.pqv
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.pqv
 
 =Paired Quadrat Variance (PQV)=
 
