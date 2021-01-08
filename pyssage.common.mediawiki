@@ -1,6 +1,6 @@
 [[home|pyssage]] » pyssage.common
 
-The common module currently contains only two global constants used in the program to define default output options. There is currently no reason for an end-user to access this module.
+The common module currently contains only two global constants used in the program to define default numeric output options. There is currently little-to-no reason for an end-user to access this module.
 
 {|
 |-
