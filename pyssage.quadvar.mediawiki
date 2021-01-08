@@ -2,13 +2,12 @@
 
 =Quadrat Variance Analyses=
 
-The following methods are all based on a similar principle. They calculate the variance of differences among 
-blocks of different sizes or scales and use the pattern of the variance estimates to determine the scale of 
-pattern. The methods differ primarily in the number and distribution of blocks being compared (the shape of the 
+Quadrat Variance analysis generally attempts to estimate the average patch size from contiguous spatial data. One-dimensional data of this type are generally referred to as transects (vectors or arrays), while two-dimensional data are surfaces (matrices). All of the methods are based on a similar principle. They calculate the variance of differences among blocks of different sizes or scales and use the pattern of the variance estimates to determine the scale of pattern. The methods differ primarily in the number and distribution of blocks being compared (the shape of the 
 logical spatial template).
 
-See Usher (1975), Ludwig and Goodall (1978), Lepš (1990), and Dale (1999) for comparisons and contrasts among 
-quadrat variance and related methods.
+See Usher (1975), Ludwig and Goodall (1978), Lepš (1990), and Dale (1999) for comparisons and contrasts among quadrat variance and related methods.
+
+For consistency, all of the methods in this module use the following notation: the one-dimensional axis is ''x'' and the two dimensional axes are ''x'' and ''y''. The number of quadrats in each dimension are ''n<sub>x</sub>'' and ''n<sub>y</sub>''. The recorded data value for a specific quadrat is ''d<sub>x</sub>'' or ''d<sub>xy</sub>'', depending on the number of dimensions. Scale, block size, and distance will be referred to as ''b''; the exact definition and interpretation of ''b'' varies somewhat with different methods.
 
 {|
 |-
@@ -46,4 +45,14 @@ quadrat variance and related methods.
 | Two-term New Local Variance Analysis (1D)
 |}
 
+
+
+==References==
+* Dale, M.R T. (1999) ''Spatial Pattern Analysis in Plant Ecology.'' Cambridge: Cambridge University Press.
+
+* Lepš, J. (1990) Comparison of transect methods for the analysis of spatial pattern. Pp. 71-82 in ''Spatial Processes in Plant Communities'', F. Krahulec, A.D.Q. Agnew, S. Agnew and J.H. Willem, eds. Prague: Academia Press.
+
+* Ludwig, J.A., and D.W. Goodall (1978) A comparison of paired- with blocked-quadrat variance methods for the analysis of spatial pattern. ''Vegetatio'' 38:49-59.
+
+* Usher, M.B. (1975) Analysis of pattern in real and artificial plant populations. ''Journal of Ecology'' 63:569-586.
 
