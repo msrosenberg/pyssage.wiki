@@ -14,7 +14,7 @@ For consistency, all of the methods in this module use the following notation: t
 ! Function
 ! Description
 |-
-| [[pyssage.quadvar.five_qv|fiveqv]]
+| [[pyssage.quadvar.five_qv|five_qv]]
 | Pentuplet Quadrat Variance (2D)
 |-
 | [[pyssage.quadvar.four_tlqv|four_tlqv]]
