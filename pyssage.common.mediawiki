@@ -1,0 +1,3 @@
+[[home|pyssage]] » pyssage.common
+
+The common module currently contains only two global constants used in the program to define default output options. 
