@@ -1,4 +1,4 @@
-[[home|pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.ttlqv
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.ttlqv
 
 
 =Two-Term Local Quadrat Variance (TTLQV)=
