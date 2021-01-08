@@ -1,0 +1,41 @@
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.four_tlqv
+
+
+=Four-Term Local Quadrat Variance (4TLQV)=
+
+Four-Term Local Quadrat Variance (4TLQV) is the 2D version of [[pyssage.quadvar.ttlqv|TTLQV]] (Dale 1990, 1999). 4TLQV calculates the mean square difference between one quarter of a square of size 2''b'' and the other three quarters of the square. Because any of the four quarters could be used as the contrast quarter, the analysis is repeated using all four possible contrasts with the resulting variances averaged.
+
+
+==Usage==
+```python
+four_tlqv(surface: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1,
+          unit_scale: Number = 1)
+```
+
+{|
+|-
+! Parameters:
+| '''transect''': a one-dimensional numpy.ndarray containing the transect to be analyzed
+|-
+!
+| '''min_block_size''': the smallest block size of the analysis (default = 1)
+|-
+!
+| '''max_block_size''': the largest block size of the analysis (default = 0, indicating 50% of the transect length for two term analyses, 33% for three term analyses)
+|-
+!
+| '''block_step''': the incremental size increase of each block size (default = 1)
+|-
+|-
+!
+| '''unit_scale''': represents the unit scale of a single block (default = 1). Can be used to rescale the units of the output, ''e.g.'', if the blocks are measured in centimeters, you could use a scale of 0.01 to have the output expressed in meters.
+|-
+|-
+! Returns:
+| A two-column numpy.ndarray, with the first column containing the scaled block size and the second the calculated variance.
+|}
+
+==References==
+* Dale, M.R T. (1990) Two-dimensional analysis of spatial pattern in vegetation for site comparison. ''Canadian Journal of Botany'' 68:149-158.
+
+* Dale, M.R T. (1999) ''Spatial Pattern Analysis in Plant Ecology.'' Cambridge: Cambridge University Press.
