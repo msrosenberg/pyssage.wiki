@@ -1,4 +1,4 @@
-[[home|pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.three_tlqv
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.three_tlqv
 
 =Three-Term Local Quadrat Variance (3TLQV)=
 
