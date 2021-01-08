@@ -1,4 +1,4 @@
-[[home|pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.three_nlv
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.three_nlv
 
 =Two-Term New Local Variance (2NLV)=
 
