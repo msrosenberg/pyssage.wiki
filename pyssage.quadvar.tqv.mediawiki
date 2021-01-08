@@ -1,4 +1,4 @@
-[[home|pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.tqv
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.tqv
 
 =Triplet Quadrat Variance (tQV)=
 
