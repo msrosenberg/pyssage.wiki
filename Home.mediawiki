@@ -1,1 +1,1 @@
-This wiki will document the basic usage of [[pyssage]], a set of Python functions for conducting spatial analyses of data, based on PaSSAGE 2.
+This wiki will document the basic usage of [[pyssage]], a set of Python functions for conducting spatial analyses of data, based on PASSaGE 2.
