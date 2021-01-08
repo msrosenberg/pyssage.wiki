@@ -1,3 +1,17 @@
 [[home|pyssage]] » pyssage.common
 
-The common module currently contains only two global constants used in the program to define default output options. 
+The common module currently contains only two global constants used in the program to define default output options. There is currently no reason for an end-user to access this module.
+
+{|
+|-
+! Variable
+! Description
+|-
+| OUT_DEC
+| The default number of decimal places for float-point numbers (value = 5)
+|-
+| OUT_FRMT
+| The default formatting string for floating-point numbers, using OUT_DEC
+|}
+
+
