@@ -1,0 +1,36 @@
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.five_qv
+
+
+=Pentuplet Quadrat Variance (5QV)=
+
+Pentuplet Quadrat Variance (5QV) is the 2D version of [[pyssage.quadvar.tqv|tQV]]. This method looks at sets of five quadrats, a center block and the four quadrats separated from it by the test distance ''b'' in each of the four cardinal directions (Fortin and Dale 2005). 
+
+==Usage==
+```python
+five_qv(surface: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1,
+        unit_scale: Number = 1)
+```
+
+{|
+|-
+! Parameters:
+| '''surface''': a two-dimensional numpy.ndarray containing the surface to be analyzed
+|-
+!
+| '''min_block_size''': the smallest block size of the analysis (default = 1)
+|-
+!
+| '''max_block_size''': the largest block size of the analysis (default = 0, indicating the maximum possible size, 33% of the shorter surface edge length)
+|-
+!
+| '''block_step''': the incremental size increase of each block size (default = 1)
+|-
+!
+| '''unit_scale''': represents the unit scale of a single block (default = 1). Can be used to rescale the units of the output, ''e.g.'', if the blocks are measured in centimeters, you could use a scale of 0.01 to have the output expressed in meters.
+|-
+! Returns:
+| A two-column numpy.ndarray, with the first column containing the scaled block size and the second the calculated variance.
+|}
+
+==References==
+* Fortin, M.-J., and M.R.T. Dale (2005) ''Spatial Analysis''. Cambridge: Cambridge University Press.
