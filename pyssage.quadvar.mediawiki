@@ -7,7 +7,7 @@ logical spatial template).
 
 See Usher (1975), Ludwig and Goodall (1978), Lepš (1990), and Dale (1999) for comparisons and contrasts among quadrat variance and related methods.
 
-For consistency, all of the methods in this module use the following notation: the one-dimensional axis is ''x'' and the two dimensional axes are ''x'' and ''y''. The number of quadrats in each dimension are ''n<sub>x</sub>'' and ''n<sub>y</sub>''. The recorded data value for a specific quadrat is ''d<sub>x</sub>'' or ''d<sub>xy</sub>'', depending on the number of dimensions. Scale, block size, and distance will be referred to as ''b''; the exact definition and interpretation of ''b'' varies somewhat with different methods.
+For consistency, all of the methods in this module use the following notation: the one-dimensional axis is ''x'' and the two dimensional axes are ''x'' and ''y''. The number of quadrats in each dimension are ''n<sub>x</sub>'' and ''n<sub>y</sub>''. The recorded data value for a specific quadrat is ''d<sub>x</sub>'' or ''d<sub>x,y</sub>'', depending on the number of dimensions. Scale, block size, and distance will be referred to as ''b''; the exact definition and interpretation of ''b'' varies somewhat with different methods.
 
 {|
 |-
