@@ -3,7 +3,11 @@
 
 =Four-Term Local Quadrat Variance (4TLQV)=
 
-Four-Term Local Quadrat Variance (4TLQV) is the 2D version of [[pyssage.quadvar.ttlqv|TTLQV]] (Dale 1990, 1999). 4TLQV calculates the mean square difference between one quarter of a square of size 2''b'' and the other three quarters of the square. Because any of the four quarters could be used as the contrast quarter, the analysis is repeated using all four possible contrasts with the resulting variances averaged.
+Four-Term Local Quadrat Variance (4TLQV) is the 2D version of [[pyssage.quadvar.ttlqv|TTLQV]] (Dale 1990, 1999). 4TLQV calculates the mean square difference between one quarter of a square of size 2''b'' and the other three quarters of the square. 
+
+[[4tlqv.svg]]
+
+Because any of the four quarters could be used as the contrast quarter, the analysis is repeated using all four possible contrasts with the resulting variances averaged.
 
 <img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+V_%7B%5Cmathbf%7BUL%7D%7D%5Cleft%28+b+%5Cright+%29+%3D+%5Cfrac%7B%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5E%7Bn_x+%2B+1+-2b%7D+%5Cdisplaystyle%5Csum_%7Bj%3D1%7D%5E%7Bn_y%2B1-2b%7D%0A%5Cleft%28%5Cmathbf%7BUR%7D%5Cleft%28+b+%5Cright+%29+%2B+%5Cmathbf%7BLL%7D%5Cleft%28+b+%5Cright+%29+%2B+%5Cmathbf%7BLR%7D%5Cleft%28+b+%5Cright+%29+-%0A3%5Cmathbf%7BUL%7D%5Cleft%28+b+%5Cright+%29+%5Cright+%29%5E2%7D%7B8b%5E3%5Cleft%28n_x+%2B+1+-+2b+%5Cright+%29%5Cleft%28n_y+%2B+1+-2b+%5Cright+%29%7D" 
 alt="V_{\mathbf{UL}}\left( b \right ) = \frac{\displaystyle\sum_{i=1}^{n_x + 1 -2b} \displaystyle\sum_{j=1}^{n_y+1-2b}
