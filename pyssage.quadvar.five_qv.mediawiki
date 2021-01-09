@@ -7,6 +7,11 @@ Pentuplet Quadrat Variance (5QV) is the 2D version of [[pyssage.quadvar.tqv|tQV]
 
 [[5qv.svg]]
 
+<img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+V_5+%5Cleft+%28b+%5Cright%29+%3D+%5Cfrac%7B%5Cdisplaystyle%5Csum_%7Bi%3Db%2B1%7D%5E%7Bn_x+-+b%7D+%5Cdisplaystyle%5Csum_%7Bj%3Db%2B1%7D%5E%7Bn_y+-+b%7D%0A%5Cleft%28d_%7Bi-b%2C+j%7D%2Bd_%7Bi%2Bb%2C+j%7D%2Bd_%7Bi%2Cj-b%7D%2Bd_%7Bi%2Cj%2Bb%7D-4d_%7Bi%2Cj%7D+%5Cright+%29%5E2%7D%7B20%5Cleft%28n_x+-+2b+%5Cright+%29%5Cleft%28n_y+-2b+%5Cright+%29%7D" 
+alt="V_5 \left (b \right) = \frac{\displaystyle\sum_{i=b+1}^{n_x - b} \displaystyle\sum_{j=b+1}^{n_y - b}
+\left(d_{i-b, j}+d_{i+b, j}+d_{i,j-b}+d_{i,j+b}-4d_{i,j} \right )^2}{20\left(n_x - 2b \right )\left(n_y -2b \right )}">
+
 ==Usage==
 ```python
 five_qv(surface: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1,
