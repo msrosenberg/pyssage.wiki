@@ -5,6 +5,8 @@
 Paired Quadrat Variance differs from the local quadrat variances in that it tests for scale by changing the 
 distance between tested quadrats without increasing block size. 
 
+[[pqv.svg]]
+
 The formula for PQV is
 
 <img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+V_P%5Cleft%28b%5Cright%29+%3D+%5Cfrac%7B%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5E%7Bn_x+-+b%7D%5Cleft%28d_i+-+d_%7Bi%2Bb%7D%5Cright%29%5E2%7D%7B2%5Cleft%28n_x+-+b%5Cright%29%7D" alt="V_P\left(b\right) = \frac{\displaystyle\sum_{i=1}^{n_x - b}\left(d_i - d_{i+b}\right)^2}{2\left(n_x - b\right)}">
