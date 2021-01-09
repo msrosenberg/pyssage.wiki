@@ -1,22 +1,12 @@
-[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadrat_variance_randomization
+[[pyssage]] » [[pyssage.quadvar]] » pyssage.quadvar.quadrat_variance_randomization
 
 =Quadrat Variance Randomization Test=
 
+This function allows one to perform a random permutation test with any of the 1D quadrat variance methods: [[pyssage.quadvar.ttlqv|ttlqv]], [[pyssage.quadvar.three_tlqv|three_tlqv]], [[pyssage.quadvar.pqv|pqv]], [[pyssage.quadvar.tqv|tqv]], [[pyssage.quadvar.two_nlv|two_nlv]], [[pyssage.quadvar.three_nlv|three_nlv]]
 
-The *quadrat_variance_randomization()* function allows one to perform a random permutation test with any of the 
-1D quadrat variance methods. To use this function, the first input, *qv_function*, is the function name you wish to 
-use for the test, *e.g.*, ttlqv (you are not calling the function, so no parentheses). The second required input, 
-*nreps*, is the number of permutations to perform. By definition, the first permutation will be the data in observed
-order (*i.e.*, unpermuted). The rest of the required and optional parameters are identical to those of the 
-non-randomization version of these methods, with the addition of one optional parameter:
+The function first calculates the quadrat variance for the input data using the specified function (observed data), then permutes the order of the data within the transect and recalculates the variance, over and over again. The observed order counts as the first permutation, so if ''nreps'' is specified as 100, this will include the observed order and 99 random permutations.
 
-*alpha:* the alpha value to report the confidence limit at [default = 0.05]
-
-The output of this function is a tuple of two numpy arrays. The first contains three columns: (1) the scaled block 
-size, (2) the observed quadrat variances, and (3) the confidence limit determined from the permutated data, based on
-*alpha*. The second matrix contains the results from all of the individual permutation tests. The first column is 
-the block size, the second the observed quadrat variances, and the remaining columns the results from each permuted 
-data set.
+Quadrat variance permutation is a one-tailed test, so the ''alpha'' confidence interval is determined by finding value at which 1-''alpha'' of the calculated variances at a given scale are less than or equal to.
 
 
 ==Usage==
@@ -29,6 +19,12 @@ quadrat_variance_randomization(qv_function, nreps: int, transect: numpy.ndarray,
 {|
 |-
 ! Parameters:
+| '''qv_function''': a one-dimensional quadrat variance function. Valid options include: [[pyssage.quadvar.ttlqv|ttlqv]], [[pyssage.quadvar.three_tlqv|three_tlqv]], [[pyssage.quadvar.pqv|pqv]], [[pyssage.quadvar.tqv|tqv]], [[pyssage.quadvar.two_nlv|two_nlv]], [[pyssage.quadvar.three_nlv|three_nlv]]
+|-
+! 
+| '''nreps''': the number of replicate permutations for the analysis
+|-
+! 
 | '''transect''': a one-dimensional numpy.ndarray containing the transect to be analyzed
 |-
 !
@@ -46,6 +42,12 @@ quadrat_variance_randomization(qv_function, nreps: int, transect: numpy.ndarray,
 !
 | '''unit_scale''': represents the unit scale of a single block (default = 1). Can be used to rescale the units of the output, ''e.g.'', if the blocks are measured in centimeters, you could use a scale of 0.01 to have the output expressed in meters.
 |-
+!
+| '''alpha''': the alpha value to report the confidence limit at (default = 0.05)
+|-
 ! Returns:
-| A two-column numpy.ndarray, with the first column containing the scaled block size and the second the calculated variance.
+| A three-column numpy.ndarray, with the first column containing the scaled block size, the second the observed variance, and the third column the confidence limit (at level ''alpha'') determined from the permuted data
+|-
+! 
+| A numpy.ndarray, with ''nreps'' + 1 columns, the first column containing the scaled block size, the second the observed variance, and the remaining columns the results from each individual permuted version of the data set.
 |}
