@@ -5,6 +5,8 @@
 
 Pentuplet Quadrat Variance (5QV) is the 2D version of [[pyssage.quadvar.tqv|tQV]]. This method looks at sets of five quadrats, a center block and the four quadrats separated from it by the test distance ''b'' in each of the four cardinal directions (Fortin and Dale 2005). 
 
+[[5qv.svg]]
+
 ==Usage==
 ```python
 five_qv(surface: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0, block_step: int = 1,
