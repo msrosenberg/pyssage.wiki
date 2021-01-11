@@ -68,4 +68,10 @@ The ''distances'' module contains functions relating to distance calculations an
 |-
 | [[pyssage.distances.trace_path|trace_path]] 
 | Report the shortest path between a pair of nodes in a network
+|-
+! Variable
+! Description
+|-
+| _EARTH_RADIUS
+| A default value for the radius of the Earth, in kilometers, based on the WGS84 average = 6371.0087714
 |}
