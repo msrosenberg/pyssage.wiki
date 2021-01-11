@@ -1,0 +1,28 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.euclidean_angle_matrix
+
+
+=Calculate a Euclidean Angle Matrix among 2D Coordinates=
+
+This function will calculate Euclidean angles among two-dimensional coordinates. The coordinates for the ''x'' and ''y'' axes should be provided as separate one-dimensional vectors. The angles in the output matrix are reported in radians. 
+
+By default these are stored in symmetric form with the angle between 0 and &pi;. If the 360 degree option is chosen, the output matrix is no longer symmetric as the angle from ''i'' to ''j'' will be the opposite of the angle from ''j'' to ''i'', ''e.g.'', &pi;/2 (90&deg;) vs 3&pi;/2 (270&deg;) or 0 vs &pi; (180&deg;).
+
+==Usage==
+```python
+euclidean_angle_matrix(x: numpy.ndarray, y: numpy.ndarray, do360: bool = False)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the coordinates along the ''x''-axis
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the coordinates along the ''y''-axis
+|-
+! 
+| '''do360''': a boolean specifying whether the angles should be reported a full (True) or half (False) of a circle (default = False)
+|-
+! Returns:
+| A square numpy.ndarray containing the calculated angles among the input coordinates. This matrix will be symmetric of '''do360''' is False and asymmetric of '''do360''' is True.
+|}
