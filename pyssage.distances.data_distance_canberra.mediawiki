@@ -1,0 +1,29 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.data_distance_canberra
+
+
+=Canberra Distance=
+
+Return the Canberra distance between two vectors ''x'' and ''y'',
+
+<img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+d_%7Bx%2Cy%7D%3D+%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5En+%5Cfrac%7B%5Cleft+%7C+x_i+-+y_i++%5Cright+%7C%7D%7B+x_i+%2B+y_i+%7D" 
+alt="d_{x,y}= \displaystyle\sum_{i=1}^n \frac{\left | x_i - y_i  \right |}{ x_i + y_i }">
+
+where ''n'' is the length of the vectors.
+
+==Usage==
+```python
+data_distance_canberra(x: numpy.ndarray, y: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the first vector
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the second vector
+|-
+! Returns:
+| A floating-point number representing the distance
+|}
