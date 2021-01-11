@@ -4,6 +4,14 @@
 =Spherical Distance=
 Returns the geodesic/great-circle distance along the globe, for two points represented by longitudes and latitudes. The units are dependent on the specified radius of the Earth (kilometers by default).
 
+The formula for the distance between points ''i'' and ''j'' is
+
+<img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+d_%7Bi%2Cj%7D%3D%5Ccos%5E%7B-1%7D%5Cleft%28%5Csin%5Cleft%28y_i+%5Cright+%29%5Csin%5Cleft%28y_j+%5Cright+%29%2B%5Ccos%5Cleft%28y_i+%5Cright+%29%5Ccos%5Cleft%28y_j+%5Cright+%29%5Ccos%5Cleft%7Cx_i+-+x_j+%5Cright%7C+%5Cright+%29R_E" 
+alt="d_{i,j}=\cos^{-1}\left(\sin\left(y_i \right )\sin\left(y_j \right )+\cos\left(y_i \right )\cos\left(y_j \right )\cos\left|x_i - x_j \right| \right )R_E">
+
+where ''x'' and ''y'' represent the longitudes and latitudes (converted to radians) and ''R<sub>E</sub>'' is the radius of the Earth.
+
 
 ==Usage==
 ```python
