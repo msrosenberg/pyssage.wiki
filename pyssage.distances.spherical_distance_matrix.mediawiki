@@ -1,0 +1,27 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.spherical_distance_matrix
+
+
+=Calculate a Spherical Distance Matrix among Latitudes and Longitudes=
+
+This function will calculate a geodesic/great-circle distance matrix for a group of points specified by longitudes and latitudes. The units are dependent on the specified radius of the Earth (kilometers by default).
+
+
+==Usage==
+```python
+spherical_distance_matrix(lon: numpy.ndarray, lat: numpy.ndarray, earth_radius: float = _EARTH_RADIUS)
+```
+
+{|
+|-
+! Parameters:
+| '''lon''': a one-dimensional numpy.ndarray containing the longitudinal coordinates
+|-
+! 
+| '''lat''': a one-dimensional numpy.ndarray containing the latitudinal coordinates 
+|-
+! 
+| '''earth_radius''': the radius of the Earth (default = [[pyssage.distances|_EARTH_RADIUS]])
+|-
+! Returns:
+| A square numpy.ndarray containing the calculated distances among the input coordinates
+|}
