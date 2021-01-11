@@ -1,0 +1,29 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.data_distance_czekanowski
+
+
+=Czekanowski Distance=
+
+Return the Czekanowski distance between two vectors ''x'' and ''y'',
+
+<img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+d_%7Bx%2Cy%7D%3D1-+%5Cfrac%7B2%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5En+%5Cmin+%5Cleft%28x_i+%2C+y_i+++%5Cright+%29%7D%7B%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5En+%5Cleft%28+x_i+%2B+y_i+%5Cright%29%7D" 
+alt="d_{x,y}=1- \frac{2\displaystyle\sum_{i=1}^n \min \left(x_i , y_i   \right )}{\displaystyle\sum_{i=1}^n \left( x_i + y_i \right)}">
+
+where ''n'' is the length of the vectors.
+
+==Usage==
+```python
+data_distance_czekanowski(x: numpy.ndarray, y: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the first vector
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the second vector
+|-
+! Returns:
+| A floating-point number representing the distance
+|}
