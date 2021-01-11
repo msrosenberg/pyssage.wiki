@@ -1,0 +1,71 @@
+[[pyssage]] » pyssage.distances
+
+=Distance Calculations=
+
+The ''distances'' module contains functions relating to distance calculations and matrices, whether based on coordinates or general data.
+
+{|
+|-
+! Function
+! Description
+|-
+| [[pyssage.distances.create_distance_classes|create_distance_classes]]
+| Create sets of distance classes/bins based on a variety of criteria
+|-
+| [[pyssage.distances.data_distance_canberra|data_distance_canberra]]
+| Calculate the Canberra distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_correlation|data_distance_correlation]]
+| Calculate the correlation distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_cosine|data_distance_cosine]]
+| Calculate the cosine distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_czekanowski|data_distance_czekanowski]]
+| Calculate the Czekanowski distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_euclidean|data_distance_euclidean]]
+| Calculate the Euclidean distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_hamming|data_distance_hamming]]
+| Calculate the Hamming distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_jaccard|data_distance_jaccard]]
+| Calculate the Jaccard distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_manhattan|data_distance_manhattan]]
+| Calculate the Manhattan distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_matrix|data_distance_matrix]]
+| Calculate a distance matrix amongst the rows of a data matrix
+|-
+| [[pyssage.distances.data_distance_squared_correlation|data_distance_squared_correlation]]
+| Calculate the squared correlation distance between a pair of vectors
+|-
+| [[pyssage.distances.data_distance_squared_euclidean|data_distance_squared_euclidean]]
+| Calculate the squared Euclidean distance between a pair of vectors
+|-
+| [[pyssage.distances.euc_angle_matrix|euc_angle_matrix]]
+| Calculate a Euclidean angle matrix among points two-dimensional space
+|-
+| [[pyssage.distances.euc_dist_matrix|euc_dist_matrix]]
+| Calculate a Euclidean distance matrix among points in one-, two, or three-dimensional space
+|-
+| [[pyssage.distances.shortest_path_distances|shortest_path_distances]]
+| Calculate a shortest path distance matrix for nodes connected in a network
+|-
+| [[pyssage.distances.sph_angle|sph_angle]]
+| Calculate the spherical angle between a pair of latitudes and longitudes
+|-
+| [[pyssage.distances.sph_angle_matrix|sph_angle_matrix]]
+| Calculate a spherical angle matrix for a set of latitudes and longitudes
+|-
+| [[pyssage.distances.sph_dist|sph_dist]]
+| Calculate the distance in km between a pair of latitudes and longitudes
+|-
+| [[pyssage.distances.sph_dist_matrix|sph_dist_matrix]]
+| Calculate a distance matrix for a set of latitudes and longitudes
+|-
+| [[pyssage.distances.trace_path|trace_path]] 
+| Report the shortest path between a pair of nodes in a network
+|}
