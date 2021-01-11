@@ -46,8 +46,8 @@ quadrat_variance_randomization(qv_function, nreps: int, data: numpy.ndarray, min
 | '''alpha''': the alpha value to report the confidence limit at (default = 0.05)
 |-
 ! Returns:
-| A three-column numpy.ndarray, with the first column containing the scaled block size, the second the observed variance, and the third column the confidence limit (at level ''alpha'') determined from the permuted data
+| '''summary_output''': A three-column numpy.ndarray, with the first column containing the scaled block size, the second the observed variance, and the third column the confidence limit (at level ''alpha'') determined from the permuted data
 |-
 ! 
-| A numpy.ndarray, with ''nreps'' + 1 columns, the first column containing the scaled block size, the second the observed variance, and the remaining columns the results from each individual permuted version of the data set.
+| '''all_output''': A numpy.ndarray, with ''nreps'' + 1 columns, the first column containing the scaled block size, the second the observed variance, and the remaining columns the results from each individual permuted version of the data set.
 |}
