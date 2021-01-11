@@ -1,0 +1,32 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.data_distance_hamming
+
+
+=Hamming Distance=
+
+Return the Hamming distance between two vectors ''x'' and ''y'', which is simply the proportion of values that differ, or 
+
+<img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+d_%7Bx%2Cy%7D%3D%5Cfrac%7B%5Cdisplaystyle%5Csum_%7Bi%3D1%7D%5En+%5Cleft%7C%5Cbegin%7Bmatrix%7D%0A1+%26+%5Ctextrm%7Bif+%7D+x_i+%5Cneq+y_i+%5C%5C+%0A0+%26+%5Ctextrm%7Bif+%7D+x_i+%3D+y_i%0A%5Cend%7Bmatrix%7D%5Cright.+%7D%7Bn%7D" 
+alt="d_{x,y}=\frac{\displaystyle\sum_{i=1}^n \left|\begin{matrix}
+1 & \textrm{if } x_i \neq y_i \\ 
+0 & \textrm{if } x_i = y_i
+\end{matrix}\right. }{n}">
+
+where ''n'' is the length of the vectors.
+
+==Usage==
+```python
+data_distance_hamming(x: numpy.ndarray, y: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the first vector
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the second vector
+|-
+! Returns:
+| A floating-point number representing the distance
+|}
