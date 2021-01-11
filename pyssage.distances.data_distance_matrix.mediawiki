@@ -1,0 +1,25 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.data_distance_matrix
+
+
+=Calculate a Distance Matrix from a Data Matrix=
+
+This function takes an input data matrix consisting of ''m'' rows and ''n'' columns and produces an ''m''&times;''m'' output matrix containing the calculated distances among each pair of rows. The function for calculating the distance can be specified as a parameter.
+
+Valid distance functions include: [[pyssage.distances.data_distance_canberra|data_distance_canberra]], [[pyssage.distances.data_distance_correlation|data_distance_correlation]], [[pyssage.distances.data_distance_cosine|data_distance_cosine]], [[pyssage.distances.data_distance_czekanowski|data_distance_czekanowski]], [[pyssage.distances.data_distance_euclidean|data_distance_euclidean]], [[pyssage.distances.data_distance_hamming|data_distance_hamming]], [[pyssage.distances.data_distance_jaccard|data_distance_jaccard]], [[pyssage.distances.data_distance_manhattan|data_distance_manhattan]], [[pyssage.distances.data_distance_squared_correlation|data_distance_squared_correlation]], [[pyssage.distances.data_distance_squared_euclidean|data_distance_squared_euclidean]]
+
+==Usage==
+```python
+data_distance_matrix(data: numpy.ndarray, distance_measure=data_distance_euclidean)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': a numpy.ndarray containing the data
+|-
+! 
+| '''distance_measure''': the function used to determine the distances among the rows of the data matrix (default = data_distance_euclidean)
+|-
+! Returns:
+| A square numpy.ndarray containing the calculated distances among the rows of input data
+|}
