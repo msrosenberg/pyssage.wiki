@@ -1,0 +1,26 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.euclidean_distance_matrix
+
+
+=Calculate a Euclidean Distance Matrix among Coordinates=
+
+This function will calculate Euclidean distance among coordinates in one, two, or three dimensions. The coordinates for each dimension should be provided as a single vector. The number of vectors provided (1, 2, or 3) inherently specifies whether the data are 1, 2, or 3 dimensional.
+
+==Usage==
+```python
+euclidean_distance_matrix(x: numpy.ndarray, y: Optional[numpy.ndarray] = None, z: Optional[numpy.ndarray] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the coordinates along the ''x''-axis
+|-
+! 
+| '''y''': (Optional) a one-dimensional numpy.ndarray containing the coordinates along the ''y''-axis
+|-
+! 
+| '''z''': (Optional) a one-dimensional numpy.ndarray containing the coordinates along the ''z''-axis
+|-
+! Returns:
+| A square numpy.ndarray containing the calculated distances among the input coordinates
+|}
