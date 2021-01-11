@@ -45,25 +45,25 @@ The ''distances'' module contains functions relating to distance calculations an
 | [[pyssage.distances.data_distance_squared_euclidean|data_distance_squared_euclidean]]
 | Calculate the squared Euclidean distance between a pair of vectors
 |-
-| [[pyssage.distances.euc_angle_matrix|euc_angle_matrix]]
+| [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]]
 | Calculate a Euclidean angle matrix among points two-dimensional space
 |-
-| [[pyssage.distances.euc_dist_matrix|euc_dist_matrix]]
+| [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]]
 | Calculate a Euclidean distance matrix among points in one-, two, or three-dimensional space
 |-
 | [[pyssage.distances.shortest_path_distances|shortest_path_distances]]
 | Calculate a shortest path distance matrix for nodes connected in a network
 |-
-| [[pyssage.distances.sph_angle|sph_angle]]
+| [[pyssage.distances.spherical_angle|spherical_angle]]
 | Calculate the spherical angle between a pair of latitudes and longitudes
 |-
-| [[pyssage.distances.sph_angle_matrix|sph_angle_matrix]]
+| [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]]
 | Calculate a spherical angle matrix for a set of latitudes and longitudes
 |-
-| [[pyssage.distances.sph_dist|sph_dist]]
+| [[pyssage.distances.spherical_distance|spherical_distance]]
 | Calculate the distance in km between a pair of latitudes and longitudes
 |-
-| [[pyssage.distances.sph_dist_matrix|sph_dist_matrix]]
+| [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]]
 | Calculate a distance matrix for a set of latitudes and longitudes
 |-
 | [[pyssage.distances.trace_path|trace_path]] 
