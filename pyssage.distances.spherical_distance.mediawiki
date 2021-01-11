@@ -2,7 +2,7 @@
 
 
 =Spherical Distance=
-Returns the geodesic/great-circle distance along the globe in km, for two points represented by longitudes and latitudes.
+Returns the geodesic/great-circle distance along the globe, for two points represented by longitudes and latitudes. The units are dependent on the specified radius of the Earth (kilometers by default).
 
 
 ==Usage==
@@ -28,5 +28,5 @@ spherical_distance(lat1: float, lat2: float, lon1: float, lon2: float, earth_rad
 | '''earth_radius''': the radius of the Earth (default = [[pyssage.distances|_EARTH_RADIUS]])
 |-
 ! Returns:
-| A floating-point number representing the distance in kilometers
+| A floating-point number representing the distance
 |}
