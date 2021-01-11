@@ -2,16 +2,16 @@
 
 =Quadrat Variance Randomization Test=
 
-This function allows one to perform a random permutation test with any of the 1D quadrat variance methods: [[pyssage.quadvar.ttlqv|ttlqv]], [[pyssage.quadvar.three_tlqv|three_tlqv]], [[pyssage.quadvar.pqv|pqv]], [[pyssage.quadvar.tqv|tqv]], [[pyssage.quadvar.two_nlv|two_nlv]], [[pyssage.quadvar.three_nlv|three_nlv]]
+This function allows one to perform a random permutation test with any of the quadrat variance methods.
 
-The function first calculates the quadrat variance for the input data using the specified function (observed data), then permutes the order of the data within the transect and recalculates the variance, over and over again. The observed order counts as the first permutation, so if ''nreps'' is specified as 100, this will include the observed order and 99 random permutations.
+The function first calculates the quadrat variance for the input data using the specified function (observed data), then permutes the order of the data within the transect or surface and recalculates the variance, over and over again. The observed order counts as the first permutation, so if ''nreps'' is specified as 100, this will include the observed order and 99 random permutations.
 
 Quadrat variance permutation is a one-tailed test, so the ''alpha'' confidence interval is determined by finding value at which 1-''alpha'' of the calculated variances at a given scale are less than or equal to.
 
 
 ==Usage==
 ```python
-quadrat_variance_randomization(qv_function, nreps: int, transect: numpy.ndarray, min_block_size: int = 1,
+quadrat_variance_randomization(qv_function, nreps: int, data: numpy.ndarray, min_block_size: int = 1,
                                max_block_size: int = 0, block_step: int = 1, wrap: bool = False,
                                unit_scale: Number = 1, alpha: float = 0.05)
 ```
@@ -19,25 +19,25 @@ quadrat_variance_randomization(qv_function, nreps: int, transect: numpy.ndarray,
 {|
 |-
 ! Parameters:
-| '''qv_function''': a one-dimensional quadrat variance function. Valid options include: [[pyssage.quadvar.ttlqv|ttlqv]], [[pyssage.quadvar.three_tlqv|three_tlqv]], [[pyssage.quadvar.pqv|pqv]], [[pyssage.quadvar.tqv|tqv]], [[pyssage.quadvar.two_nlv|two_nlv]], [[pyssage.quadvar.three_nlv|three_nlv]]
+| '''qv_function''': a quadrat variance function. Valid options include: [[pyssage.quadvar.ttlqv|ttlqv]], [[pyssage.quadvar.three_tlqv|three_tlqv]], [[pyssage.quadvar.pqv|pqv]], [[pyssage.quadvar.tqv|tqv]], [[pyssage.quadvar.two_nlv|two_nlv]], [[pyssage.quadvar.three_nlv|three_nlv]], [[pyssage.quadvar.four_tlqv|four_tlqv]], [[pyssage.quadvar.nine_tlqv|nine_tlqv]], [[pyssage.quadvar.five_qv|five_qv]]
 |-
 ! 
 | '''nreps''': the number of replicate permutations for the analysis
 |-
 ! 
-| '''transect''': a one-dimensional numpy.ndarray containing the transect to be analyzed
+| '''data''': a one- or two-dimensional numpy.ndarray containing the transect or surface to be analyzed
 |-
 !
 | '''min_block_size''': the smallest block size of the analysis (default = 1)
 |-
 !
-| '''max_block_size''': the largest block size of the analysis (default = 0, indicating the maximum possible size, 50% of the transect length)
+| '''max_block_size''': the largest block size of the analysis (default = 0, indicating the maximum possible size, depending on the method)
 |-
 !
 | '''block_step''': the incremental size increase of each block size (default = 1)
 |-
 !
-| '''wrap''': treat the transect as a circle where the ends meet (default = False)
+| '''wrap''': treat the transect as a circle where the ends meet (default = False); only applies to 1D analyses
 |-
 !
 | '''unit_scale''': represents the unit scale of a single block (default = 1). Can be used to rescale the units of the output, ''e.g.'', if the blocks are measured in centimeters, you could use a scale of 0.01 to have the output expressed in meters.
