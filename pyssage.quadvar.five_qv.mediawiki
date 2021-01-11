@@ -27,7 +27,7 @@ five_qv(surface: numpy.ndarray, min_block_size: int = 1, max_block_size: int = 0
 | '''min_block_size''': the smallest block size of the analysis (default = 1)
 |-
 !
-| '''max_block_size''': the largest block size of the analysis (default = 0, indicating the maximum possible size, 33% of the shorter surface edge length)
+| '''max_block_size''': the largest block size of the analysis (default = 0, indicating the maximum possible size, 50% of the shorter surface edge length)
 |-
 !
 | '''block_step''': the incremental size increase of each block size (default = 1)
