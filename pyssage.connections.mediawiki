@@ -1,0 +1,32 @@
+[[pyssage]] » pyssage.connections
+
+=Connections and Tessellations=
+
+This module contains functions to calculate tessellation and connection/network schemes among points.
+
+{|
+|-
+! Function
+! Description
+|-
+| [[pyssage.connections.connect_distance_range|connect_distance_range]]
+| Create connections for specified distances or sets of distances
+|-
+| [[pyssage.connections.delaunay_tessellation|delaunay_tessellation]]
+| delaunay_tessellation
+|-
+| [[pyssage.connections.gabriel_network|gabriel_network]]
+| Create a Gabriel network
+|-
+| [[pyssage.connections.least_diagonal_network|least_diagonal_network]]
+| Create a Least-Diagonal Network
+|-
+| [[pyssage.connections.minimum_spanning_tree|minimum_spanning_tree]]
+| Create a Minimum-spanning Tree
+|-
+| [[pyssage.connections.nearest_neighbor_connections|nearest_neighbor_connections]]
+| Create connections for ''k'' nearest neighbors
+|-
+| [[pyssage.connections.relative_neighborhood_network|relative_neighborhood_network]]
+| Create a Relative Neighborhood Network
+|}
