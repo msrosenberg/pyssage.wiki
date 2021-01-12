@@ -13,7 +13,7 @@ This module contains functions to calculate tessellation and connection/network 
 | Create connections for specified distances or sets of distances
 |-
 | [[pyssage.connections.delaunay_tessellation|delaunay_tessellation]]
-| Create both a Delaunay Triangulation and a Voronoi Tessellation
+| Create both a Delaunay and a Voronoi Tessellation
 |-
 | [[pyssage.connections.gabriel_network|gabriel_network]]
 | Create a Gabriel network
