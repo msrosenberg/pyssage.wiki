@@ -22,7 +22,7 @@ This module contains functions to calculate tessellation and connection/network 
 | Create a Least Diagonal Network
 |-
 | [[pyssage.connections.minimum_spanning_tree|minimum_spanning_tree]]
-| Create a Minimum-spanning Tree
+| Create a Minimum Spanning Tree
 |-
 | [[pyssage.connections.nearest_neighbor_connections|nearest_neighbor_connections]]
 | Create connections for ''k'' nearest neighbors
