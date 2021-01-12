@@ -23,7 +23,7 @@ shortest_path_distances(distances: numpy.ndarray, connections: Connections)
 | '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
 |-
 ! 
-| '''connections''': A Connection object containing connections or edges among the ''n'' points describing its network
+| '''connections''': A [[Connections]] object containing connections or edges among the ''n'' points describing its network
 |-
 ! Returns:
 | '''output_dists''': an ''n''&times;''n'' matrix containing the shortest-path distances 
