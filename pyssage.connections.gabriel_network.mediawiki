@@ -1,0 +1,38 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.gabriel_network
+
+
+=Create a Gabriel Network/Graph=
+
+In a Gabriel Graph, a connection scheme proposed by Gabriel and Sokal (1969), two points are connected when the circle associated with the diameter that has the two points as endpoints does not have another point within its circumference.
+<p align="center">
+[[gabriel.svg||]]
+</p>
+Mathematically, two points ''i'' and ''j'' are connected if the square of the distance between them is less than the sum of the squared distance between each of these points and any other point ''k''. 
+
+<br>
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Ctextrm%7BConnect+%7D%5C%2C+i%5C%2C+%5Ctextrm%7B+and+%7D%5C%2C+j%5C%2C+%5Ctextrm%7B+if+%7D%5C%2C+d_%7Bi%2Cj%7D%5E2+%3C+d_%7Bi%2Ck%7D%5E2+%2B+d_%7Bj%2Ck%7D%5E2+%5C%2C%5Ctextrm%7B+for+%7D%5C%2C%5Ctextrm%7B+all+%7D%5C%2C+k" 
+alt="\textrm{Connect }\, i\, \textrm{ and }\, j\, \textrm{ if }\, d_{i,j}^2 < d_{i,k}^2 + d_{j,k}^2 \,\textrm{ for }\,\textrm{ all }\, k">
+
+This network may produce closed loops but will not produce connections which cross each other.
+
+The input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
+
+
+==Usage==
+```python
+gabriel_network(distances: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
+|-
+! Returns:
+| A [[Connections]] object
+|}
+
+==References==
+* Gabriel, K.R., and R.R. Sokal (1969) A new statistical approach to geographic variation analysis. ''Systematic Zoology'' 18:259-278.
+
+* Matula, D.W., and R.R. Sokal (1980) Properties of Gabriel graphs relevant to geographic variation research and the clustering of points in the plane. ''Geographical Analysis'' 12:205-222.
