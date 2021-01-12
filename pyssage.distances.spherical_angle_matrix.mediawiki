@@ -1,0 +1,29 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.spherical_angle_matrix
+
+
+=Calculate a Spherical Angle Matrix among Latitudes and Longitudes=
+
+This function will calculate Spherical/Great-Circle angles among latitudinal and longitudinal coordinates. The coordinates for the longitudes and latitudes should be provided as separate one-dimensional vectors. The angles in the output matrix are reported in radians, from 0 to 2&pi;. 
+
+The output of this function is not symmetric as the bearing from point ''i'' to point ''j'' on the surface of a sphere is not simply the opposite of point ''j'' to point ''i''.
+
+
+==Usage==
+```python
+spherical_angle_matrix(lon: numpy.ndarray, lat: numpy.ndarray, mode: str = "midpoint")
+```
+
+{|
+|-
+! Parameters:
+| '''lon''': a one-dimensional numpy.ndarray containing the longitudinal coordinates 
+|-
+! 
+| '''lat''': a one-dimensional numpy.ndarray containing the latitiduinal coordinates 
+|-
+! 
+| '''mode''': a string representing the mode of calculation; options are "initial" and "midpoint" (default = "midpoint"). See [[pyssage.distances.spherical_angle]] for more information on the modes
+|-
+! Returns:
+| A square numpy.ndarray containing the calculated angles, in radians, among the input coordinates
+|}
