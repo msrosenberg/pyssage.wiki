@@ -1,0 +1,59 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.spherical_angle
+
+
+=Spherical Angle/Bearing=
+Returns the angle/bearing for two points represented by longitudes and latitudes. 
+
+In general, the angle/bearing one would follow when traveling between two points on a globe would vary while traversing the great-circle. Because of this, we include two modes for estimating the bearing/angle.
+
+==Initial Bearing==
+
+Also known as the ''forward azimuth'', this is the direction which if followed in a straight line along a great-circle arc will take you from one point to the other. The formula for the initial bearing between points ''i'' and ''j'' is
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Ctheta_%7Bi%2Cj%7D%3D%5Cfrac%7B%5Cpi%7D%7B2%7D+-+%5Ctan%5E%7B-1%7D%5Cleft%28%5Cfrac%7B%5Csin%7B%5Cleft%28x_j+-+x_i+%5Cright%29%5Ccos%5Cleft%28y_j+%5Cright+%29%7D%7D%7B%5Ccos%5Cleft%28y_i+%5Cright+%29%5Csin%5Cleft%28y_j+%5Cright%29+-+%5Csin%5Cleft%28y_i+%5Cright+%29+%5Ccos%5Cleft%28y_j+%5Cright+%29+%5Ccos+%5Cleft%28x_j+-+x_i+%5Cright+%29++%7D+%5Cright+%29%0A" 
+alt="\theta_{i,j}=\frac{\pi}{2} - \tan^{-1}\left(\frac{\sin{\left(x_j - x_i \right)\cos\left(y_j \right )}}{\cos\left(y_i \right )\sin\left(y_j \right) - \sin\left(y_i \right ) \cos\left(y_j \right ) \cos \left(x_j - x_i \right )  } \right )
+">
+
+where ''x'' and ''y'' represent the longitudes and latitudes (converted to radians).
+
+==Midpoint Bearing==
+
+Alternatively, one can calculate the bearing to the midpoint of the path between the two points. The coordinates of the midpoint are calculated as:
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+x_%7B%5Ctextrm%7Bmid%7D%7D+%3D+x_i+%2B+%5Ctan%5E%7B-1%7D%5Cleft%28%5Cfrac%7B%5Ccos%5Cleft%28y_j+%5Cright+%29%5Csin%5Cleft%28x_j+-+x_i+%5Cright+%29%7D%7B%5Ccos%5Cleft%28y_i+%5Cright+%29%2B%5Ccos%5Cleft%28y_j+%5Cright+%29%5Ccos%5Cleft%28x_j+-+x_i+%5Cright+%29%7D+%5Cright+%29%0A" 
+alt="x_{\textrm{mid}} = x_i + \tan^{-1}\left(\frac{\cos\left(y_j \right )\sin\left(x_j - x_i \right )}{\cos\left(y_i \right )+\cos\left(y_j \right )\cos\left(x_j - x_i \right )} \right )
+">
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+y_%7B%5Ctextrm%7Bmid%7D%7D+%3D+%5Ctan%5E%7B-1%7D%5Cleft%28%5Cfrac%7B%5Csin%5Cleft%28y_i+%5Cright+%29%5Csin%5Cleft%28y_j+%5Cright+%29%7D%7B%5Csqrt%7B%5Cleft%28%5Ccos%5Cleft%28y_i+%5Cright+%29%2B%5Ccos%5Cleft%28y_j+%5Cright+%29%5Ccos%5Cleft%28x_j+-+x_i++%5Cright+%29%5Cright%29%5E2+%2B+%5Cleft%28%5Ccos%5Cleft%28y_j+%5Cright+%29%5Csin%5Cleft%28x_j+-+x_i+%5Cright+%29+%5Cright+%29%5E2%7D%7D+%5Cright+%29%0A" 
+alt="y_{\textrm{mid}} = \tan^{-1}\left(\frac{\sin\left(y_i \right )\sin\left(y_j \right )}{\sqrt{\left(\cos\left(y_i \right )+\cos\left(y_j \right )\cos\left(x_j - x_i  \right )\right)^2 + \left(\cos\left(y_j \right )\sin\left(x_j - x_i \right ) \right )^2}} \right )
+">
+
+The bearing from point ''i'' to the midpoint the uses the same formula as the initial bearing, replacing ''x<sub>j</sub>'' and ''y<sub>j</sub>'' with ''x''<sub>mid</sub> and ''y''<sub>mid</sub>, respectively.
+
+
+
+==Usage==
+```python
+spherical_angle(lat1: float, lat2: float, lon1: float, lon2: float, mode: str = "midpoint")
+```
+
+{|
+|-
+! Parameters:
+| '''lat1''': the latitude of the first point
+|-
+! 
+| '''lat2''': the latitude of the second point
+|-
+! 
+| '''lon1''': the longitude of the first point
+|-
+! 
+| '''lon2''': the longitude of the second point
+|-
+! 
+| '''mode''': a string representing the mode of calculation; options are "initial" and "midpoint" (default = "midpoint")
+|-
+! Returns:
+| A floating-point number between 0 and 2&pi; representing the angle, in radians
+|}
