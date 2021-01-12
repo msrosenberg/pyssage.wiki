@@ -1,0 +1,36 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.least_diagonal_network
+
+
+=Create a Least Diagonal Network=
+
+The Least Diagonal Network (Fraser and van den Driessche 1972) is a triangulation scheme very similar to the [[Delaunay Tessellation]]; in practice, most of the connections are identical (Dale 1999; Upton and Fingleton 1985). In this scheme, connections are added one-by-one to the network, from shortest to longest, as long as a new connection does not intersect any previously added connection.
+
+The inputs into this function are both the coordinates as separate vectors and a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
+
+
+==Usage==
+```python
+least_diagonal_network(x: numpy.ndarray, y: numpy.ndarray, distances: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the coordinates along the ''x''-axis
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the coordinates along the ''y''-axis
+|-
+! 
+| '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
+|-
+! Returns:
+| A [[Connections]] object
+|}
+
+==References==
+* Dale, M.R T. (1999) ''Spatial Pattern Analysis in Plant Ecology''. Cambridge: Cambridge University Press.
+
+* Fraser, A.R., and P. van den Driessche (1972) Triangles, density and pattern in point populations. Pp. 277-286 in ''Proceedings of the 3rd Conference of the Advisory Group of Forest Statisticians''. Jouy-en-Josas, France: International Union for Research organization, Institut National de la Recherche Agronomique.
+
+* Upton, G.J.G., and B. Fingleton (1985) ''Spatial Data Analysis by Example. Volume 1: Point Pattern and Quantitative Data''. Chichester: John Wiley & Sons.
