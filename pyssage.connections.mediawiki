@@ -19,7 +19,7 @@ This module contains functions to calculate tessellation and connection/network 
 | Create a Gabriel network
 |-
 | [[pyssage.connections.least_diagonal_network|least_diagonal_network]]
-| Create a Least-Diagonal Network
+| Create a Least Diagonal Network
 |-
 | [[pyssage.connections.minimum_spanning_tree|minimum_spanning_tree]]
 | Create a Minimum-spanning Tree
