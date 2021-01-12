@@ -8,9 +8,9 @@ The relative neighborhood network is a connection scheme in which two points are
 [[relneighbor.svg||]]
 </p>
 Mathematically, another way to think of this is that points ''i'' and ''j'' are connected if the distance between them, ''d<sub>i,j</sub>'', is less than the maximum of ''d<sub>i,k</sub>'' and ''d<sub>j,k</sub>'' for all other points ''k''.
-<p align="center">
+
+<br>
 '''Connect ''i'' and ''j'' if ''d<sub>i,j</sub>'' < max(''d<sub>i,k</sub>'' , ''d<sub>j,k</sub>'') for all ''k'' '''
-</p>
 
 This network may produce closed loops but will not produce connections which cross each other.
 
