@@ -1,0 +1,26 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.trace_path
+
+
+=Trace Shortest Path=
+
+Given the trace matrix from the [[pyssage.distances.shortest_path_distances|shortest_path_distances]] function, report the actual path between points ''i'' and ''j'' as a list of integers representing the passed-through nodes. If there is no path, the resultant list will be empty.
+
+==Usage==
+```python
+trace_path(i: int, j: int, trace_matrix: dict)
+```
+
+{|
+|-
+! Parameters:
+| '''i''': the starting point in the path
+|-
+! 
+| '''j''': the target point in the path
+|-
+! 
+| '''trace_matrix''': a dictionary containing a trace matrix output from the [[pyssage.distances.shortest_path_distances|shortest_path_distances]] function
+|-
+! Returns:
+| a list containing the shortest path from node ''i'' to node ''j'' (inclusive). If there is no such path in the network, the resultant list is empty
+|}
