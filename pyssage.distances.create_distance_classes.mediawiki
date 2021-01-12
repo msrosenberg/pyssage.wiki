@@ -20,7 +20,8 @@ The output is a two column numpy.ndarray, representing lower and upper bounds of
 
 ==Usage==
 ```python
-create_distance_classes(dist_matrix: numpy.ndarray, class_mode: str, mode_value: Number, set_max_dist: Union[float, str, None] = None)
+create_distance_classes(dist_matrix: numpy.ndarray, class_mode: str, mode_value: Number, 
+                        set_max_dist: Union[float, str, None] = None)
 ```
 
 {|
