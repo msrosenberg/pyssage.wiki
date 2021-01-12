@@ -1,0 +1,23 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.minimum_spanning_tree
+
+
+=Create a Minimum Spanning Tree=
+
+A minimum spanning tree is a connections matrix in which all of the points are connected in a single network without any reticulate (closed) loops and in which the sum of the distances along each connection is minimal. The procedure works by starting with a single point in the “connected” group and placing the remaining points in an “unconnected” group. The code then finds the shortest distance between a point in the connected group and one in the unconnected group and connects that pair. The procedure is repeated until all of the points have been added to the network. 
+
+The input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
+
+
+==Usage==
+```python
+minimum_spanning_tree(distances: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
+|-
+! Returns:
+| A [[Connections]] object
+|}
