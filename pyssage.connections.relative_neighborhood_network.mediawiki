@@ -4,10 +4,9 @@
 =Create a Relative Neighborhood Network=
 
 The relative neighborhood network is a connection scheme in which two points are connected if the intersection between the two circles centered on the two points with radii equal to the distance between the points does not contain any additional points. 
-
-[[relneighbor.svg||Diagram explaining the concept of the relative neighborhood network]]
-
-
+<p align="center">
+[[relneighbor.svg||]]
+</p>
 Mathematically, another way to think of this is that points ''i'' and ''j'' are connected if the distance between them, ''d<sub>i,j</sub>'', is less than the maximum of ''d<sub>i,k</sub>'' and ''d<sub>j,k</sub>'' for all other points ''k''.
 <p align="center">
 '''Connect ''i'' and ''j'' if ''d<sub>i,j</sub>'' < max(''d<sub>i,k</sub>'' , ''d<sub>j,k</sub>'') for all ''k'' '''
@@ -16,8 +15,6 @@ Mathematically, another way to think of this is that points ''i'' and ''j'' are 
 This network may produce closed loops but will not produce connections which cross each other.
 
 The input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
-
-The output is a connection scheme stored as [[Connections]]
 
 
 ==Usage==
@@ -31,9 +28,5 @@ relative_neighborhood_network(distances: numpy.ndarray)
 | '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
 |-
 ! Returns:
-| A Connection object
+| A [[Connections]] object
 |}
-
-==References==
-
-
