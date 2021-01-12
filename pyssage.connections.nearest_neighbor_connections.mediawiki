@@ -1,0 +1,29 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.nearest_neighbor_connections
+
+
+=Create a Nearest Neighbors Network=
+
+This procedure finds the ''k'' nearest neighbors to every point. The nearest neighbor for a point is simply the point that is closest to it. By default the matrix is forced to be symmetric (if A is connected to B, B is also connected to A), but the function can be told to allow asymmetry, since the nearest neighbor of one point is not necessarily the nearest neighbor of the other point. A nearest-neighbor network does not have to completely span the points (''i.e.'', not all points will necessarily connect to other points within the network); usually it will not.
+
+The input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
+
+
+==Usage==
+```python
+nearest_neighbor_connections(distances: numpy.ndarray, k: int = 1, symmetric: bool = True)
+```
+
+{|
+|-
+! Parameters:
+| '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
+|-
+! 
+| '''k''': the number of nearest neighbors to connect (default = 1)
+|-
+! 
+| '''symmetric''': should connections always be symmetric (defualt = True) or allow asymmetric connections because the nearest neighbor of point A does not necessarily have A as it's nearest neighbor
+|-
+! Returns:
+| A [[Connections]] object
+|}
