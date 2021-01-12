@@ -1,0 +1,42 @@
+[[pyssage]] » [[pyssage.distances]] » pyssage.distances.create_distance_classes
+
+=Create Distance Classes/Bins=
+
+A function to automatically create distance classes (or bins) for a distance matrix, based on one of four criteria, specified by the '''class_mode''' parameter:
+
+# "set class width": user sets a fixed width they desire for each class; the function determines how many classes are necessary. '''mode_value''' should be a number representing the desired width
+
+# "set pair count": user sets a fixed count they desire for each class; the function determines how many classes are necessary. Actual distance counts can vary from desired due to ties. '''mode_value''' should be an integer representing the desired count
+
+# "determine class width": the user sets the number of classes they desire; the function determines a width such that each class will have the same width. '''mode_value''' should be an integer representing the desired number of classes
+
+# "determine pair count": the user sets the number of classes they desire; the function determines class boundaries so each class has the same number of distances. Actual distance counts may vary due to ties. '''mode_value''' should be an integer representing the desired number of classes
+
+
+The primary input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
+
+The output is a two column numpy.ndarray, representing lower and upper bounds of each class. The lower bound is inclusive, the upper bound is exclusive. The algorithm will automatically increase the limit of the largest class by a tiny fraction, if necessary, to guarantee all distances are included in a class.
+
+
+==Usage==
+```python
+create_distance_classes(dist_matrix: numpy.ndarray, class_mode: str, mode_value: Number, set_max_dist: Union[float, str, None] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''dist_matrix''': the matrix containing the distances 
+|-
+! 
+| '''class_mode''': a string specifying the mode used to create the distance classes. Valid values are "set class width", "set pair count", "determine class width", and "determine pair count"
+|-
+! 
+| '''mode_value''': an additional number whose specific meaning changes depending on the class_mode; see general description above for more details
+|-
+!
+| '''set_max_dist''': an optional parameter one can use to set the maximum bound for class creation. Valid types include None, float, int, and str. Normally classes are created up-to-and-including the largest observed distance in this matrix. Setting a value for this parameter will restrict class creation up to (and including) that value. If the value entered is a number, that will be treated as the largest distance to include. To specify the maximum distance as a percentage of the observed maximum distance found in the input matrix, enter the fraction as a string between 0 and 1 (''e.g.'', "0.5" to indicate 50%). When a value is set all automatic divisions will only include distances below the value. As an example, if one is requesting 10 classes of equal width, those ten classes will be created as 1/10th of this set maximum value, rather than 1/10th of the observed maximum value. Default = None (include all distances).
+|-
+! Returns:
+| a two-column numpy.ndarray where each row contains the lower and upper bounds (first and second columns, respectively) of each class. The lower bound is inclusive of the class, the upper bound is exclusive
+|}
