@@ -1,0 +1,37 @@
+[[pyssage]] » [[pyssage.utils]] » pyssage.utils.create_output_table
+
+=Create Output Table=
+
+Function to create a well-formatted set of strings representing an output table, including headers and computationally determined spacing of columns. The table is added to a list provided as input so it can be inserted into a broader set of output strings. Column widths are automatically determined based on the data in the table and requested formatting.
+
+
+==Usage==
+```python
+create_output_table(output_text: list, table_data: list, col_headers: tuple, col_formats: tuple,
+                    out_dec: int = OUT_DEC, sbc: int = 3)
+```
+
+{|
+|-
+! Parameters:
+| '''param output_text''': a list where the output will be appended; it can be empty or contain strings, but must already have been instantiated
+|-
+! 
+| '''table_data''': a list of lists containing the data to appear in the table; each sublist represents a row of the table and all sublists must contain the same number of columns
+|-
+! 
+| '''col_headers''': a tuple containing strings representing headers for each column in the table
+|-
+!
+| '''col_formats''': a tuple containing basic string formatting codes, generally expected to be either just "f" or "d" or "". Minimum width will be automatically determined and decimal places for floating point numbers are controlled by '''out_dec'''
+|-
+!
+| '''out_dec''': the number of decimal places to output floating point numbers in the table; all floating-point numbers in the table will be output to this same number. Default = [[pyssage.common|pyssage.common.OUT_DEC]]
+|-
+!
+| '''sbc''': the number of spaces to use between each column in the table (default = 3)
+|-
+! Returns:
+| None
+|}
+
