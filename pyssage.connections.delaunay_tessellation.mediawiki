@@ -24,10 +24,10 @@ delaunay_tessellation(x: numpy.ndarray, y: numpy.ndarray)
 | '''y''': a one-dimensional numpy.ndarray containing the coordinates along the ''y''-axis
 |-
 ! Returns:
-| '''tessellation''': A [[VoronoiTessellation]] object
+| '''tessellation''': A [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]] object
 |-
 ! 
-| '''connections''': A [[Connections]] object
+| '''connections''': A [[pyssage.classes.Connections|Connections]] object
 |}
 
 ==References==
