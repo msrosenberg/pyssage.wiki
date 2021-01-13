@@ -25,5 +25,5 @@ nearest_neighbor_connections(distances: numpy.ndarray, k: int = 1, symmetric: bo
 | '''symmetric''': should connections always be symmetric (defualt = True) or allow asymmetric connections because the nearest neighbor of point A does not necessarily have A as it's nearest neighbor
 |-
 ! Returns:
-| A [[Connections]] object
+| A [[pyssage.classes.Connections|Connections]] object
 |}
