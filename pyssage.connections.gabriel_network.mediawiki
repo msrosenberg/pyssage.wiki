@@ -29,7 +29,7 @@ gabriel_network(distances: numpy.ndarray)
 | '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
 |-
 ! Returns:
-| A [[Connections]] object
+| A [[pyssage.classes.Connections|Connections]] object
 |}
 
 ==References==
