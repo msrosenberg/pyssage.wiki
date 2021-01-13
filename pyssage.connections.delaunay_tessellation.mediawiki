@@ -1,0 +1,42 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.delaunay_tessellation
+
+=Delaunay and Voronoi Tessellations=
+
+The Delaunay Tessellation (1928, 1934) (also known as Delaunay Triangulation) is a connection scheme based on triplets of points. Three points (''i'', ''j'', and ''k'') are connected as a triangle if the circle which circumscribes them does not contain any other point ''l'' within its circumference.
+
+[[delaunay.svg]]
+
+The logical dual of the Delaunay tessellation is the Dirichlet Tessellation (1850). Dirichlet tessellations, more commonly known as Voronoi Polygons (1909) and Thiessen Polygons (1911) (among others), creates a cell around each point. The cell represents the area in space that is closer to that point than to any other point. The edges of each cell consist of the perpendicular bisectors of each connection in the Delaunay Tessellation.
+
+'''Warning:''' This function will likely crash if there are multiple points with identical (''x'', ''y'') coordinates in the input.
+
+==Usage==
+```python
+delaunay_tessellation(x: numpy.ndarray, y: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the coordinates along the ''x''-axis
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the coordinates along the ''y''-axis
+|-
+! Returns:
+| '''tessellation''': A [[VoronoiTessellation]] object
+|-
+! 
+| '''connections''': A [[Connections]] object
+|}
+
+==References==
+* Delaunay, B. (1928) Sur la sphère vide. Pp. 695-700 in ''Proceedings of the International Mathematical Congress held in Toronto'', August 11-16. Toronto: University of Toronto Press.
+
+* Delaunay, B. (1934) Sur la sphère vide. ''Bulletin de L'Academie des Sciences de L'URSS Classe des Sciences Mathématiques et Naturelles'' 7:793-800.
+
+* Dirichlet, G.L. (1850) Uber die Preduction der positiven quadrtischen Formen mit drei unbestimmten ganzen Zahlen. ''Journal für die reine und angewandte Mathematik'' 40:209-234.
+
+* Thiessen, A.W. 1911. Precipitation averages for large areas. ''Monthly Weather Review'' 39:1082-1084.
+
+* Voronoi, G.F. (1909) Recherches sur les paralleloèdres primitifs. ''Journal für die reine und angewandte Mathematik'' 136:67-179.
