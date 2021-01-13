@@ -10,7 +10,7 @@
 | Anisotropy Analyses
 |-
 | [[pyssage.classes]]
-| 
+| Customized classes
 |-
 | [[pyssage.common]]
 | Shared Code
