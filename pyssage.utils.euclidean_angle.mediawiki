@@ -1,0 +1,34 @@
+[[pyssage]] » [[pyssage.utils]] » pyssage.utils.euclidean_angle
+
+
+=Euclidean Angle=
+Returns the angle for two points in Euclidean space.
+
+By default this angle will range between 0 and &pi; and point order ("1 to 2" vs. "2 to 1") is ignored. If the 360 degree option is chosen, the resultant angle will range from 0 to 2&pi; and point order will change the result (the resulting angles would be &pi; radians (180&deg;) apart).
+
+
+==Usage==
+```python
+euclidean_angle(x1: float, y1: float, x2: float, y2: float, do360: bool = False)
+```
+
+{|
+|-
+! Parameters:
+| '''x1''': the ''x''-coordinate of the first point
+|-
+! 
+| '''y1''': the ''y''-coordinate of the first point
+|-
+! 
+| '''x2''': the ''x''-coordinate of the second point
+|-
+! 
+| '''y2''': the ''y''-coordinate of the second point
+|-
+! 
+| '''do360''': a boolean specifying whether the angle should be reported over full (True) or half (False) of a circle (default = False)
+|-
+! Returns:
+| A floating-point number representing the angle, in radians
+|}
