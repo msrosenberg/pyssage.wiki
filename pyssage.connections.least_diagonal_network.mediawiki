@@ -25,7 +25,7 @@ least_diagonal_network(x: numpy.ndarray, y: numpy.ndarray, distances: numpy.ndar
 | '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
 |-
 ! Returns:
-| A [[Connections]] object
+| A [[pyssage.classes.Connections|Connections]] object
 |}
 
 ==References==
