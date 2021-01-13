@@ -1,0 +1,21 @@
+[[pyssage]] » [[pyssage.utils]] » pyssage.utils.check_for_square_matrix
+
+
+=Check for a Square Matrix=
+
+Utility function to confirm that an input numpy.ndarray is two-dimensional and square. Returns the length of one size of the square if true, otherwise function raises an error.
+
+
+==Usage==
+```python
+check_for_square_matrix(distances: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''distances''': an numpy.ndarray
+|-
+! Returns:
+| The length of one side (''n''), assuming the matrix is square (''n''&times;''n'')
+|}
