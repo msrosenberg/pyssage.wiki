@@ -1,0 +1,32 @@
+[[pyssage]] » pyssage.classes
+
+=Classes=
+
+This module contains custom classes and types for PySSaGE. Most are simply used internally.
+
+{|
+|-
+! Class
+! Description
+|-
+| [[pyssage.classes.Connections|Connections]]
+| Custom class to hold the output of various connection matrix functions
+|-
+| Number
+| This is a simple type set for function typing that includes both int and float as valid entries
+|-
+| [[pyssage.classes.Point|Point]]
+| Custom internal class to hold points, used as part of tessellation calculations
+|-
+| [[pyssage.classes.Triangle|Triangle]]
+| Custom internal class to hold triangles, used as part of tessellation calculations
+|-
+| [[pyssage.classes.VoronoiEdge|VoronoiEdge]]
+| Custom class to store tessellation edge information, used by the [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]
+|-
+| [[pyssage.classes.VoronoiPolygon|VoronoiPolygon]]
+| Custom class to store tessellation polygon information, used by the [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]
+|-
+| [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]
+| Custom class to hold tessellation output
+|}
