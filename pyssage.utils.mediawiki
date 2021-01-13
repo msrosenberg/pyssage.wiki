@@ -1,0 +1,23 @@
+[[pyssage]] » pyssage.utils
+
+=Utility Functions=
+
+This module contains internal utility functions.
+
+{|
+|-
+! Function
+! Description
+|-
+| [[pyssage.utils.check_for_square_matrix|check_for_square_matrix]]
+| Confirm whether an input matrix is 2D and square
+|-
+| [[pyssage.utils.create_output_table|create_output_table]]
+| Common function to create formatted tables of text and numbers
+|-
+| [[pyssage.utils.euclidean_angle|euclidean_angle]]
+| Calculate the angle between a pair of points in Euclidean space
+|-
+| [[pyssage.utils.flatten_half|flatten_half]]
+| Extract the lower triangle of a square, symmetric matrix
+|}
