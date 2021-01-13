@@ -1,0 +1,29 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.connect_distance_range
+
+
+=Distance-based Connections=
+
+Function to connect all pairs separated by a particular range of distances. Points will not be connected to themselves, even with a distance of zero
+
+The input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
+
+
+==Usage==
+```python
+connect_distance_range(distances: numpy.ndarray, maxdist: float, mindist: float = 0)
+```
+
+{|
+|-
+! Parameters:
+| '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
+|-
+! 
+| '''maxdist''': the maximum distance between points to connect; this distance is exclusive, ''i.e.'', points separated by exactly this distance will not be connected
+|-
+! 
+| '''mindist''': the minimum distance between points to connect (default = 0); this distance is inclusive
+|-
+! Returns:
+| A [[Connections]] object
+|}
