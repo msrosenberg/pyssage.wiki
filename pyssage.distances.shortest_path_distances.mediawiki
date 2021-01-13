@@ -9,7 +9,7 @@ This code follows the Floyd-Warshall algorithm (as described in Corman ''et al.'
 
 The first input into this function is a pre-determined distance matrix stored as a square numpy.ndarray. Some of the pyssage functions that create these include [[pyssage.distances.data_distance_matrix|data_distance_matrix]], [[pyssage.distances.euclidean_angle_matrix|euclidean_angle_matrix]], [[pyssage.distances.euclidean_distance_matrix|euclidean_distance_matrix]], [[pyssage.distances.spherical_angle_matrix|spherical_angle_matrix]], [[pyssage.distances.spherical_distance_matrix|spherical_distance_matrix]], and [[pyssage.distances.shortest_path_distances|shortest_path_distances]].
 
-The second input is a connection scheme stored as [[Connections]]. See the [[pyssage.connections]] submodule for algorithms which create these data structures.
+The second input is a connection scheme stored as [[pyssage.classes.Connections|Connections]]. See the [[pyssage.connections]] submodule for algorithms which create these data structures.
 
 
 ==Usage==
@@ -23,7 +23,7 @@ shortest_path_distances(distances: numpy.ndarray, connections: Connections)
 | '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
 |-
 ! 
-| '''connections''': A [[Connections]] object containing connections or edges among the ''n'' points describing its network
+| '''connections''': A [[pyssage.classes.Connections|Connections]] object containing connections or edges among the ''n'' points describing its network
 |-
 ! Returns:
 | '''output_dists''': an ''n''&times;''n'' matrix containing the shortest-path distances 
