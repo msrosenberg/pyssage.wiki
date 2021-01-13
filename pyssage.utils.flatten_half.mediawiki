@@ -49,13 +49,13 @@ Utility function which takes a square, symmetric matrix as input (''e.g.'', a di
 
 ==Usage==
 ```python
-flatten_half(x: numpy.ndarray)
+flatten_half(square_matrix: numpy.ndarray)
 ```
 
 {|
 |-
 ! Parameters:
-| '''x''': an ''n''&times;''n'' matrix
+| '''square_matrix''': an ''n''&times;''n'' matrix
 |-
 ! Returns:
 | A one-dimensional numpy.ndarray
