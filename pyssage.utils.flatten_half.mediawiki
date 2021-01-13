@@ -1,7 +1,7 @@
 [[pyssage]] » [[pyssage.utils]] » pyssage.utils.flatten_half
 
 
-=Create a Gabriel Network/Graph=
+=Flatten Half of a Symmetric Matrix=
 
 Utility function which takes a square, symmetric matrix as input (''e.g.'', a distance matrix) extracts the values from the lower triangle of the matrix and returns them in a single column numpy.ndarray.
 
