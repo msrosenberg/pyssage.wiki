@@ -25,5 +25,5 @@ connect_distance_range(distances: numpy.ndarray, maxdist: float, mindist: float 
 | '''mindist''': the minimum distance between points to connect (default = 0); this distance is inclusive
 |-
 ! Returns:
-| A [[Connections]] object
+| A [[pyssage.classes.Connections|Connections]] object
 |}
