@@ -1,5 +1,7 @@
 [[pyssage]] » [[pyssage.classes]] » pyssage.classes.VoronoiPolygon
 
+=VoronoiPolygon=
+
 A internal class to hold a polygon that makes up part of a [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]. There are three types of polygons: internal (where all of the vertices are real, observed points), external (where at least one of the vertices is an artificial boundary point), and infinity (the space which surrounds the tessellation).
 
 {|
