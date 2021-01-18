@@ -1,5 +1,7 @@
 [[pyssage]] » [[pyssage.classes]] » pyssage.classes.Triangle
 
+=Triangle=
+
 A simple internal class that is used as part of tessellation determination. It is not currently used for data input.
 
 {|
