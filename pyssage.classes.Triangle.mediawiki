@@ -1,0 +1,36 @@
+[[pyssage]] » [[pyssage.classes]] » pyssage.classes.Triangle
+
+A simple internal class that is used as part of tessellation determination. It is not currently used for data input.
+
+{|
+|-
+! Parameter
+! Description
+|-
+| center
+| A [[pyssage.classes.Point|Point]] representing the center of the triangle
+|-
+| points
+| A three-item list containing the vertices of the triangle, each of type [[pyssage.classes.Point|Point]]
+|-
+| xc
+| The ''x''-coordinate of the center of the triangle
+|-
+| yc
+| The ''y''-coordinate of the center of the triangle
+|-
+! Function
+! Description
+|-
+| find_circle
+| Calculates the center of a circle that circumscribes the triangle
+|-
+| radius
+| Returns the radius of the circle that circumscribes the triangle
+|-
+| x
+| Returns the ''x''-coordinate of the ith point
+|-
+| y
+| Returns the ''y''-coordinate of the ith point
+|}
