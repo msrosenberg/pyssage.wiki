@@ -23,14 +23,14 @@ A simple internal class that is used as part of tessellation determination. It i
 ! Description
 |-
 | find_circle()
-| Determines the center of a circle that circumscribes the triangle
+| None: Determines the center of a circle that circumscribes the triangle
 |-
 | radius()
-| Returns the radius of the circle that circumscribes the triangle
+| float: returns the radius of the circle that circumscribes the triangle
 |-
 | x(i: int)
-| Returns the ''x''-coordinate of the ''i''<sup>th</sup> point
+| float: returns the ''x''-coordinate of the ''i''<sup>th</sup> vertex of the triangle
 |-
 | y(i: int)
-| Returns the ''y''-coordinate of the ''i''<sup>th</sup> point
+| float: returns the ''y''-coordinate of the ''i''<sup>th</sup> vertex of the triangle
 |}
