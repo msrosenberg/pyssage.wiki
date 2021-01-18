@@ -1,0 +1,19 @@
+[[pyssage]] » [[pyssage.classes]] » pyssage.classes.Point
+
+A simple internal class that is used as part of tessellation determination. It is not currently used for data input.
+
+{|
+|-
+! Parameter
+! Description
+|-
+| x
+| The ''x''-coordinate of the point
+|-
+| y
+| The ''y''-coordinate of the point
+|-
+| real
+| A boolean indicating whether this is a real point (''i.e.'', actually part of the input data) or a manufactured point used to set bounds on the coordinate space
+|}
+
