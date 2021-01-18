@@ -1,5 +1,7 @@
 [[pyssage]] » [[pyssage.classes]] » pyssage.classes.VoronoiEdge
 
+=Voronoi Edge=
+
 A simple internal class that is used as part of tessellation description. It holds information about the edges in the tessellation. An edge is a "line" which connects start_vertex to end_vertex. Vertices may have as many as three edges connected to the, leading to potentially two predecessor edges and two successor edges, one of each in the clockwise and counter-clockwise directions. Each side of the edge abuts a polygon, with right and left defined based on the start-to-end vector of the edge.
 
 {|
