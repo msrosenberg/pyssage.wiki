@@ -1,0 +1,43 @@
+[[pyssage]] » [[pyssage.anisotropy]] » pyssage.anisotropy.bearing_analysis
+
+
+=Bearing Analysis=
+
+The bearing analysis (Falsetti and Sokal 1993) is a method of determining the direction of greatest correlation between data distance and geographic distance. The procedure starts with two matrices: a data distance matrix '''V''' and a geographic distance matrix '''D'''. '''D''' is transformed into a new matrix, '''G'''<sub>θ</sub>, by multiplying each entry of '''D''' by the squared cosine of the angle between a fixed bearing (θ) and that of each pair of points,
+
+<img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+G_%7Bij%7D%3DD_%7Bij%7D%5Ccos%5E2%5Cleft%28%5Ctheta-%5Calpha_%7Bij%7D+%5Cright+%29" 
+alt="G_{ij}=D_{ij}\cos^2\left(\theta-\alpha_{ij} \right )">
+
+where ''G<sub>ij</sub>'' is the ''ij''<sup>th</sup> element of matrix '''G''', ''D<sub>ij</sub>'' is the ''ij''<sup>th</sup> element of matrix '''D''', and α<sub>''ij''</sub> is the angular bearing of points ''i'' and ''j''. If the two bearings point in the same direction (''i.e.'', θ – α<sub>''ij''</sub> = 0), the cos<sup>2</sup> will equal one; if the bearings are at right angles to each other, the cos<sup>2</sup> will equal zero. This transformation essentially weights each geographic distance by its alignment with a test direction.
+
+The correlation between '''V''' and '''G'''<sub>θ</sub> is calculated via a [[pyssage.mantel|Mantel]] test and repeated for a set of θ. The maximal correlation occurs when large distances in the data are correlated with large geographic distances between points that lie roughly in the same direction as the fixed bearing. The direction of maximal correlation indicates the most likely direction of a gradient. The significance of each Mantel correlation can be determined through the asymptotic ''t''-test or by a standard Mantel permutation test ('''not yet implemented''').
+
+==Usage==
+```python
+bearing_analysis(data: numpy.ndarray, distances: numpy.ndarray, angles: numpy.ndarray, nbearings: int = 36)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': a square numpy.ndarray containing data distance measures among the observations
+|-
+! 
+| '''distances''': a square numpy.ndarray containing geographic distances among the observations
+|-
+! 
+| '''angles''': a square numpy.ndarray containing angular measures among the observations
+|-
+! 
+| '''nbearings''': an integer representing the number of bearings to test; the default is 36 (''i.e.'', every 5&deg;)
+|-
+! Returns:
+| '''output_values''': a list of lists containing computed values from the analysis 
+|-
+! 
+| '''output_text''': a list containing textual output from the analysis
+|}
+
+==References==
+* Falsetti, A.B., and R.R. Sokal (1993) Genetic structure of human populations in the British Isles. ''Annals of Human Biology'' 20:215-229.
