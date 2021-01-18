@@ -2,7 +2,7 @@
 
 =Anisotropy Analyses=
 
-This module contains analyses for anisotropic patterns, ''i.e.'', patterns which differ by direction (patterns which are the same in all directions are called ''isotropic'').
+Anisotropy analysis is the study of whether spatial pattern differs along different cardinal axes, for example, is the same pattern found along a North-South bearing as along an East-West bearing.
 
 {|
 |-
