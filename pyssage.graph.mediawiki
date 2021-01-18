@@ -1,0 +1,58 @@
+[[pyssage]] » pyssage.graph
+
+=Graphical Output=
+
+The '''graph''' module contains sample functions for producing basic graphical representations of the results of many of the included analyses. 
+
+These are currently not meant for production level graphics and instead illustrate how one might graph the results. At this time most of the produced plots are at most minimally customizable. For custom results there are three primary options:
+
+* Make a copy of the appropriate graphing function and modify the code
+
+* Take the analysis data and re-plot in a graphing program of your choice
+
+* Export the figure (preferably in a vector format such as svg or eps) and modify it in a program such as InkScape or Illustrator.
+
+Use of this module requires ''matplotlib'' which serves as the underlying graphic engine.
+
+
+{|
+|-
+! Class
+! Description
+|-
+| [[pyssage.graph.FigOutput|FigOutput]]
+| A class containing some basic common options for figure creation and output
+|-
+! Function
+! Description
+|-
+| [[pyssage.graph.draw_bearing|draw_bearing]]
+| Graph the results of a [[pyssage.anisotropy.bearing_analysis|bearing analysis]]
+|-
+| [[pyssage.graph.draw_bearing_correlogram|draw_bearing_correlogram]]
+| Graph the results of a [[pyssage.correlogram.bearing_correlogram|bearing correlogram analysis]]
+|-
+| [[pyssage.graph.draw_connections|draw_connections]]
+| Graph the connections contained within a [[pyssage.classes.Connections|Connections]] object
+|-
+| [[pyssage.graph.draw_correlogram|draw_correlogram]]
+| Graph the results of a [[pyssage.correlogram.correlogram|correlogram analysis]]
+|-
+| [[pyssage.graph.draw_distance_class_distribution|draw_distance_class_distribution]]
+| Graph the distribution of distances with a distance class set
+|-
+| [[pyssage.graph.draw_quadvar_result|draw_quadvar_result]]
+| Graph the results of a [[pyssage.quadvar|quadrat variance analysis]]
+|-
+| [[pyssage.graph.draw_shortest_path|draw_shortest_path]]
+| Graph the shortest path between two points
+|-
+| [[pyssage.graph.draw_tessellation|draw_tessellation]]
+| Graph a [[pyssage.classes.VoronoiTessellation|tessellation]]
+|-
+| [[pyssage.graph.draw_transect|draw_transect]]
+| Graph a transect
+|-
+| [[pyssage.graph.draw_windrose_correlogram|draw_windrose_correlogram]]
+| Graph the results of a [[pyssage.correlogram.windrose_correlogram|windrose correlogram analysis]]
+|}
