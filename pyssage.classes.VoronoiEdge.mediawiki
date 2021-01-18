@@ -7,27 +7,27 @@ A simple internal class that is used as part of tessellation description. It hol
 ! Property
 ! Description
 |-
-| cw_predecessor
-| [[pyssage.classes.VoronoiEdge|VoronoiEdge]]: the edge which precedes this edge in the clockwise direction
-|-
 | ccw_predecessor
 | [[pyssage.classes.VoronoiEdge|VoronoiEdge]]: the edge which precedes this edge in the counter-clockwise direction
-|-
-| cw_successor
-| [[pyssage.classes.VoronoiEdge|VoronoiEdge]]: the edge which follows this edge in the clockwise direction
 |-
 | ccw_successor
 | [[pyssage.classes.VoronoiEdge|VoronoiEdge]]: the edge which follows this edge in the counter-clockwise direction
 |-
+| cw_predecessor
+| [[pyssage.classes.VoronoiEdge|VoronoiEdge]]: the edge which precedes this edge in the clockwise direction
+|-
+| cw_successor
+| [[pyssage.classes.VoronoiEdge|VoronoiEdge]]: the edge which follows this edge in the clockwise direction
+|-
 | end_vertex
 | [[pyssage.classes.Point|Point]]: the vertex at the end of this edge
 |-
-| start_vertex
-| [[pyssage.classes.Point|Point]]: the vertex at the start of this edge
+| left_polygon
+| [[pyssage.classes.VoronoiPolygon|VoronoiPolygon]]: the polygon to the left of this edge
 |-
 | right_polygon
 | [[pyssage.classes.VoronoiPolygon|VoronoiPolygon]]: the polygon to the right of this edge
 |-
-| left_polygon
-| [[pyssage.classes.VoronoiPolygon|VoronoiPolygon]]: the polygon to the left of this edge
+| start_vertex
+| [[pyssage.classes.Point|Point]]: the vertex at the start of this edge
 |}
