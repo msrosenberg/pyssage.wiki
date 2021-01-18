@@ -19,7 +19,7 @@ A simple internal class that is used as part of tessellation determination. It i
 | yc
 | The ''y''-coordinate of the center of the triangle
 |-
-! Function
+! Method
 ! Description
 |-
 | find_circle
