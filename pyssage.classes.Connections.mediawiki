@@ -1,0 +1,68 @@
+[[pyssage]] » [[pyssage.classes]] » pyssage.classes.Connections
+
+=Connections=
+
+A Connections object is a special container meant to keep track of connections or edges or linkages among pairs of points or nodes. It can most simply be visualized as an ''n''&times;''n'' matrix, where ''n'' represents the number of points/nodes and the value in the matrix represents whether the points are connected or not, although other possible formulations of the class are possible.
+
+Connnections objects can be either inherently symmetric (default) or asymmetric. This needs to be set at the time of construction, along with the number of points that are potentially connected to each other.
+
+The default space is no points are connected. Connections can be added using the store() method. Once added, a connection cannot be removed. You can check the status of a particular connection from point ''i'' to ''j'' by using them as a tuple key, Connections[i, j] where the result is a boolean about their connection status.
+
+The connections can be exported into a variety of formats using the as_xxxxx() methods, where xxxxx indicates the desired form.
+
+{|
+|-
+! Property
+! Description
+|-
+| angles
+| numpy.ndarray &#x7c; None: a Pointer to the original angles matrix that were used to construct the connections, if applicable
+|-
+| distances
+| numpy.ndarray &#x7c; None: a Pointer to the original distance matrix that were used to construct the connections, if applicable
+|-
+| max_scale
+| float: the maximum distance represented in the connections, set if the connections matrix was created through [[pyssage.connections.connect_distance_range|connect_distance_range]], otherwise 0
+|-
+| min_scale
+| float: the minimum distance represented in the connections, set if the connections matrix was created through [[pyssage.connections.connect_distance_range|connect_distance_range]], otherwise 0
+|-
+| n
+| int: the number of points within the Connections object (not the number of connected pairs); you can also get this value by using len() on the Connections
+|-
+! Method
+! Description
+|-
+| as_binary()
+| numpy.ndarray: return an expression of the connections as an ''n''&times;''n'' binary (0/1) matrix, where connections are indicated by 1 and non-connections by 0
+|-
+| as_boolean()
+| numpy.ndarray: return an expression of the connections as an ''n''&times;''n'' boolean matrix, where connections are indicated by True and non-connections by False
+|-
+| as_point_dict()
+| dict: return an expression of the connections as a dictionary; the dictionary will contain a key for every point, represented by the index. The value associated with each key is a set containing the points that the key is connected to. For example 2: {0, 1, 3} would indicate that point 2 is connected to points 0, 1, and 3. Symmetry is not assumed, so the reverse connection would have to be found in the corresponding set, ''e.g.'', 0: {2} would show that point 0 is also connected to point 2
+|-
+| as_pair_list()
+| list: return an expression of the connections as a list of point pairs; the returned list will contain a series of sublists, where each sublist contains the indices of two points that are connected, ''e.g.'', [0, 2]. If the connections are asymmetric, the logic is the connection goes from the first point to the second point, so both [''i'', ''j''] and [''j'', ''i''] will be included in the list if necessary. If the connections are symmetric, only one instance of the pair will be included, ''i.e'', you will not see both [''i'', ''j''] and [''j'', ''i''] in the list.
+|-
+| as_reverse_binary()
+| numpy.ndarray: return an expression of the connections as an ''n''&times;''n'' binary (1/0) matrix, where connections are indicated by 0 and non-connections by 1; this is useful when you want the connections to serve as a form of "distance" such that connected pairs should have shorter distances than non-connected pairs
+|-
+| connected_from(i: int)
+| set: returns the set of points connected from point ''i''; this will be identical to connected_to() if is_symmetric() = True
+|-
+| connected_to(j: int)
+| set: returns the set of points connected to point ''j''; this will be identical to connected_from() if is_symmetric() = True
+|-
+| is_symmetric()
+| boolean: designates whether the connections are intrinsically symmetric or asymmetric; this is set depending on the method used to construct the connecitons
+|-
+| mid_scale()
+| float: returns the midpoint of the distances represented in the connections (''i.e.'', midpoint between min_scale and max_scale)
+|-
+| n_pairs()
+| int &#x7c; float: returns the number of connected pairs of points; for an asymmetric matrix, each connection counts as 1/2, so result may not be an integer
+|-
+| store(i: int, j:int)
+| None: store a connection from point ''i'' to point ''j''; if the connections are inherently symmetric, also stores ''j'' to ''i''
+|}
