@@ -7,13 +7,13 @@ A simple internal class that is used as part of tessellation determination. It i
 ! Property
 ! Description
 |-
+| real
+| boolean: Indicates whether this is a real point (True), ''i.e.'', actually part of the input data, or a manufactured point (False) used to set bounds on the coordinate space
+|-
 | x
 | float: The ''x''-coordinate of the point
 |-
 | y
 | float: The ''y''-coordinate of the point
-|-
-| real
-| boolean: Indicates whether this is a real point (True), ''i.e.'', actually part of the input data, or a manufactured point (False) used to set bounds on the coordinate space
 |}
 
