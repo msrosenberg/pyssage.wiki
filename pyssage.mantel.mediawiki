@@ -1,0 +1,60 @@
+[[pyssage]] » pyssage.mantel
+
+=Mantel tests=
+
+The Mantel test (Mantel 1967; Mantel and Valand 1970) is an extremely versatile statistical test that has many uses, including spatial analysis. The Mantel test examines the relationship between two square matrices (often distance matrices) '''X''' and '''Y'''. The values within each matrix (''X<sub>ij</sub>'' or ''Y<sub>ij</sub>'') represent a relationship between points ''i'' and ''j''. The relationship represented by a matrix could be geographic distance, a data distance, an angle, a binary matrix, or almost any other conceivable data. Often one matrix is a binary matrix representing a hypothesis of relationships among the points or some other relationship (''e.g.'', ''X<sub>ij</sub>'' may equal 1 if points ''i'' and ''j'' are from the same country and 0 if they are not). By definition, the diagonals of both matrices are always filled with zeros.
+
+
+The Mantel module only has a single public function:
+
+[[pyssage]] » [[pyssage.mantel]] » pyssage.mantel.mantel
+
+==Usage==
+```python
+mantel(input_matrix1: numpy.ndarray, input_matrix2: numpy.ndarray, partial: list, permutations: int = 0, tail: str = "both")
+```
+
+{|
+|-
+! Parameters:
+| '''input_matrix1''': a two-dimensional square numpy.ndarray containing the first matrix
+|-
+!
+| '''input_matrix2''': a two-dimensional square numpy.ndarray containing the second matrix
+|-
+!
+| '''partial''': a list containing zero or more additional two-dimensional numpy.ndarrays to be held constant while evaluating the relationship of input_matrix1 and input_matrix2
+|-
+!
+| '''permutations''': the number of matrix permutations to conduct to evaluation significance (default = 0)
+|-
+!
+| '''tail''': a string specifying the desired significance tail; valid options are "left", "right", and "both" (default)
+|-
+! Returns:
+| '''r''': the observed Mantel correlation coefficient
+|-
+!
+| '''p_value''': the ''p''-value for ''r'' estimated using the expected permutational variance
+|-
+!
+| '''output_text''': a list containing textual output from the test
+|-
+!
+| '''permuted_left_p''': the left-tail ''p''-value determined from a permutation test, if run
+|-
+!
+| '''permuted_right_p''': the right-tail ''p''-value determined from a permutation test, if run
+|-
+!
+| '''permuted_two_p''': the two-tailed ''p''-value determined from a permutation test, if run
+|-
+!
+| '''z_score''': the standardized z-score comparing the expected and observed Mantel ''Z''
+|}
+
+==References==
+* Mantel, N. (1967) The detection of disease clustering and a generalized regression approach. ''Cancer Research'' 27:209-220.
+
+* Mantel, N., and R.S. Valand (1970) A technique of nonparametric multivariate analysis. ''Biometrics'' 26:547-558.
+
