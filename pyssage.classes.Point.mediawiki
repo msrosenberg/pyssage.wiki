@@ -4,7 +4,7 @@ A simple internal class that is used as part of tessellation determination. It i
 
 {|
 |-
-! Parameter
+! Property
 ! Description
 |-
 | x
