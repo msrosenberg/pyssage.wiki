@@ -9,6 +9,6 @@ This module contains analyses for anisotropic patterns, ''i.e.'', patterns which
 ! Function
 ! Description
 |-
-| [[pyssage.connections.bearing_analysis|bearing_analysis]]
+| [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]
 | Perform a bearing analysis
 |}
