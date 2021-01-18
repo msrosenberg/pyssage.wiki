@@ -8,29 +8,29 @@ A simple internal class that is used as part of tessellation determination. It i
 ! Description
 |-
 | center
-| A [[pyssage.classes.Point|Point]] representing the center of the triangle
+| [[pyssage.classes.Point|Point]]: the center of the triangle
 |-
 | points
-| A three-item list containing the vertices of the triangle, each of type [[pyssage.classes.Point|Point]]
+| list: a three-item list containing the vertices of the triangle, each of type [[pyssage.classes.Point|Point]]
 |-
 | xc
-| The ''x''-coordinate of the center of the triangle
+| float: the ''x''-coordinate of the center of the triangle
 |-
 | yc
-| The ''y''-coordinate of the center of the triangle
+| float: the ''y''-coordinate of the center of the triangle
 |-
 ! Method
 ! Description
 |-
-| find_circle
-| Calculates the center of a circle that circumscribes the triangle
+| find_circle()
+| Determines the center of a circle that circumscribes the triangle
 |-
-| radius
+| radius()
 | Returns the radius of the circle that circumscribes the triangle
 |-
-| x
-| Returns the ''x''-coordinate of the ith point
+| x(i: int)
+| Returns the ''x''-coordinate of the ''i''<sup>th</sup> point
 |-
-| y
-| Returns the ''y''-coordinate of the ith point
+| y(i: int)
+| Returns the ''y''-coordinate of the ''i''<sup>th</sup> point
 |}
