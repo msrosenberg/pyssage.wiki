@@ -1,0 +1,27 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.FigOutput
+
+=FigOutput=
+
+A basic container with common parameters used to control graphic output. Either figshow needs to be set to True or figname should be set (or both). If figshow is False and figname is empty, no figure will be produced.
+
+{|
+|-
+! Property
+! Description
+|-
+| figsize
+| tuple: Indicates the size of the figure, in inches; the default is (8, 6).
+|-
+| dpi
+| int: Specifies the dots-per-inch of the figure; the default is 100.
+|-
+| figshow
+| boolean: Specifies whether to show the figure on the screen; the default is True.
+|-
+| figname
+| str: Specifies a file name to save the figure to; if left blank the figure is not saved to a file; the default is "" (''i.e.'', do not save to file).
+|-
+| figformat
+| str: Specifies the file format to save the figure to, if figname is not ""; available formats depend on system architecture, but generally will include "pdf", "eps", "svg", and "png", among possible others. If you enter an invalid format for your system, a list of all valid formats will be returned. The default is "png".
+|}
+
