@@ -1,0 +1,43 @@
+[[pyssage]] » [[pyssage.classes]] » pyssage.classes.VoronoiPolygon
+
+A internal class to hold a polygon that makes up part of a [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]. There are three types of polygons: internal (where all of the vertices are real, observed points), external (where at least one of the vertices is an artificial boundary point), and infinity (the space which surrounds the tessellation).
+
+{|
+|-
+! Property
+! Description
+|-
+| edges
+| list: a list containing all of the edges ([[pyssage.classes.VoronoiEdge|VoronoiEdge]]) in the tessellation
+|-
+| infinity
+| boolean: designates whether the polygon is the surrounding space (True) or not
+|-
+| name
+| str: an automatically generated label for the polygon
+|-
+| point
+| [[pyssage.classes.Point|Point]]: the observed point in the interior of the polygon
+
+|-
+! Method
+! Description
+|-
+| get_all_vertices()
+| list &#x7c; None: (preferred method) returns a list of the vertices surrounding the polygon in order; first attempts to use the simpler get_vertices() function, then falls back on a more complicated function if get_vertices() fails; the "infinity" polygon returns None
+|-
+| get_area()
+| float &#x7c; None: returns the area of the polygon, if it is internal; external and infinity polygons lack a defined area and return None
+|-
+| get_circumference()
+| float &#x7c; None: returns the circumference of the polygon, if it is internal; external and infinity polygons lack a defined circumference and return None
+|-
+| get_vertices()
+| list &#x7c; None: (for internal use) returns a list of the vertices surrounding the polygon in order; only works for fully internal polygons and will return None for external polygons or the infinity polygon
+|-
+| nedges()
+| int: returns the number of edges surrounding the polygon
+|-
+| nvertices()
+| int: returns the number of vertices surrounding the polygon
+|}
