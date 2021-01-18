@@ -8,12 +8,12 @@ A simple internal class that is used as part of tessellation determination. It i
 ! Description
 |-
 | x
-| The ''x''-coordinate of the point
+| float: The ''x''-coordinate of the point
 |-
 | y
-| The ''y''-coordinate of the point
+| float: The ''y''-coordinate of the point
 |-
 | real
-| A boolean indicating whether this is a real point (''i.e.'', actually part of the input data) or a manufactured point used to set bounds on the coordinate space
+| boolean: Indicates whether this is a real point (True), ''i.e.'', actually part of the input data, or a manufactured point (False) used to set bounds on the coordinate space
 |}
 
