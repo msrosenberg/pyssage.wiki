@@ -26,8 +26,8 @@ A simple internal class that is used as part of tessellation description. It hol
 | [[pyssage.classes.Point|Point]]: the vertex at the start of this edge
 |-
 | right_polygon
-| int: the number of the polygon to the right of this edge
+| [[pyssage.classes.VoronoiPolygon|VoronoiPolygon]]: the polygon to the right of this edge
 |-
 | left_polygon
-| int: the number of the polygon to the left of this edge
+| [[pyssage.classes.VoronoiPolygon|VoronoiPolygon]]: the polygon to the left of this edge
 |}
