@@ -12,7 +12,7 @@ A function for illustrating the relative breadth and counts of distance pairs br
 ==Usage==
 ```python
 draw_distance_class_distribution(dist_matrix: numpy.ndarray, dist_class: numpy.ndarray, title: str = "",
-                                 figoutput: Optional[FigOutput] = None):
+                                 figoutput: Optional[FigOutput] = None)
 ```
 
 {|
