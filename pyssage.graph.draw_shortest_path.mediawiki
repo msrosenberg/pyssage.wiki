@@ -1,0 +1,43 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_shortest_path
+
+
+=Draw Shortest Path=
+
+A function for graphing the shortest path among a pair of points given a particular connection scheme, based on use of the [[pyssage.distances.shortest_path_distances|shortest_path_distances]] function.
+
+==Example Figure==
+[[draw_shortest_path.svg]]
+
+
+==Usage==
+```python
+draw_shortest_path(connections, xcoords: numpy.ndarray, ycoords: numpy.ndarray, trace_dict: dict,
+                   startp: int, endp: int, title: str = "", figoutput: Optional[FigOutput] = None):
+```
+
+{|
+|-
+! Parameters:
+| '''connections''': connection data stored as [[pyssage.classes.Connections|Connections]]
+|-
+! 
+| '''xcoords''': a one-dimensional numpy.ndarray containing the ''x''-coordinates of the original points
+|-
+! 
+| '''ycoords''': a one-dimensional numpy.ndarray containing the ''y''-coordinates of the original points
+|-
+! 
+| '''trace_dict''': a dictionary containing shortest-path tracing data, output by [[pyssage.distances.shortest_path_distances|shortest_path_distances]]
+|-
+! 
+| '''startp''': the index of the starting point of the path
+|-
+! 
+| '''endp''': the index of the ending point of the path
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
