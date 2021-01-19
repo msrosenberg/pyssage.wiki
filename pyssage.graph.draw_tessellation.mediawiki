@@ -11,8 +11,8 @@ A function for graphing a tessellation, including the points it was based on.
 
 ==Usage==
 ```python
-draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, ycoords: numpy.ndarray, title: str = "",
-                  figoutput: Optional[FigOutput] = None)
+draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, ycoords: numpy.ndarray, 
+                  title: str = "", figoutput: Optional[FigOutput] = None)
 ```
 
 {|
