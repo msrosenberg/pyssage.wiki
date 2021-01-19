@@ -1,0 +1,34 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_connections
+
+
+=Draw Connections=
+
+A function for graphing connections among a set of points.
+
+==Example Figure==
+[[draw_connections.svg]]
+
+
+==Usage==
+```python
+draw_connections(connections, xcoords: numpy.ndarray, ycoords: numpy.ndarray, title: str = "",
+                 figoutput: Optional[FigOutput] = None):
+```
+
+{|
+|-
+! Parameters:
+| '''connections''': connection data stored as [[pyssage.classes.Connections|Connections]]
+|-
+! 
+| '''xcoords''': a one-dimensional numpy.ndarray containing the ''x''-coordinates of the original points
+|-
+! 
+| '''ycoords''': a one-dimensional numpy.ndarray containing the ''u''-coordinates of the original points
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
