@@ -1,0 +1,34 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_tessellation
+
+
+=Draw Tessellation=
+
+A function for graphing a tessellation, including the points it was based on.
+
+==Example Figure==
+[[draw_tessellation.svg]]
+
+
+==Usage==
+```python
+draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, ycoords: numpy.ndarray, title: str = "", 
+                  figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''tessellation''': tessellation data stores as [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]
+|-
+! 
+| '''xcoords''': a one-dimensional numpy.ndarray containing the ''x''-coordinates of the original points
+|-
+! 
+| '''ycoords''': a one-dimensional numpy.ndarray containing the ''u''-coordinates of the original points
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
