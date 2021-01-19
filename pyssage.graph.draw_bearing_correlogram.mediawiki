@@ -1,0 +1,32 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_bearing_correlogram
+
+
+=Draw Bearing Correlogram=
+
+A function for graphing a [[pyssage.correlogram.bearing_correlogram|bearing_correlogram]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South).
+
+
+==Example Figure==
+[[draw_bearing_correlogram.svg]]
+
+
+==Usage==
+```python
+draw_bearing_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool = True, alpha: float = 0.05,
+                         figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': the output values of [[pyssage.correlogram.bearing_correlogram|bearing_correlogram]]
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''symmetric''': a boolean specifying whether the figure should be draw over the entire symmetric 360&deg; (default = True) or only over 180&deg; (False)
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
