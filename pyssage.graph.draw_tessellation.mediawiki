@@ -18,7 +18,7 @@ draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, yco
 {|
 |-
 ! Parameters:
-| '''tessellation''': tessellation data stores as [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]
+| '''tessellation''': tessellation data stored as [[pyssage.classes.VoronoiTessellation|VoronoiTessellation]]
 |-
 ! 
 | '''xcoords''': a one-dimensional numpy.ndarray containing the ''x''-coordinates of the original points
