@@ -12,7 +12,7 @@ A function for graphing connections among a set of points.
 ==Usage==
 ```python
 draw_connections(connections, xcoords: numpy.ndarray, ycoords: numpy.ndarray, title: str = "",
-                 figoutput: Optional[FigOutput] = None):
+                 figoutput: Optional[FigOutput] = None)
 ```
 
 {|
