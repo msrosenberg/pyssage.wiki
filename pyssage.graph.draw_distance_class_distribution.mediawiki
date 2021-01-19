@@ -1,0 +1,31 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_distance_class_distribution
+
+
+=Draw Distance Class Distribution=
+
+A function for illustrating the relative breadth and counts of distance pairs broken into distance classes/bins, such as those created by the [[pyssage.distances.create_distance_classes|create_distance_classes]] function. The distance pairs are ordered from shortest to longest along the ''x''-axis; the bounds of each class are used to illustrate both the width and pair counts.
+
+==Example Figure==
+[[draw_distance_class_distribution.svg]]
+
+
+==Usage==
+```python
+draw_distance_class_distribution(dist_matrix: numpy.ndarray, dist_class: numpy.ndarray, title: str = "",
+                                 figoutput: Optional[FigOutput] = None):
+```
+
+{|
+|-
+! Parameters:
+| '''dist_matrix''': the distances stored as a square numpy.ndarray
+|-
+! 
+| '''dist_class''': a set of distance classes, such as produced by the [[pyssage.distances.create_distance_classes|create_distance_classes]] function
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
