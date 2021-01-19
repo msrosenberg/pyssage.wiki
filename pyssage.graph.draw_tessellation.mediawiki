@@ -24,7 +24,7 @@ draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, yco
 | '''xcoords''': a one-dimensional numpy.ndarray containing the ''x''-coordinates of the original points
 |-
 ! 
-| '''ycoords''': a one-dimensional numpy.ndarray containing the ''u''-coordinates of the original points
+| '''ycoords''': a one-dimensional numpy.ndarray containing the ''y''-coordinates of the original points
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
