@@ -1,0 +1,45 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_windrose_correlogram
+
+
+=Draw Bearing Correlogram=
+
+A function for graphing a [[pyssage.correlogram.windrose_correlogram|windrose_correlogram]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South).
+
+
+==Example Figures==
+===Metric Value Figure===
+[[draw_windrose_correlogram.svg]]
+
+===Sector Count Figure===
+[[draw_windrose_correlogram_cnts.svg]]
+
+
+==Usage==
+```python
+draw_windrose_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool = True, alpha: float = 0.05,
+                          show_counts: bool = False, is_mantel: bool = False, figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': the all output values from [[pyssage.correlogram.windrose_correlogram|windrose_correlogram]]
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''symmetric''': a boolean specifying whether the figure should be draw over the entire symmetric 360&deg; (default = True) or only over 180&deg; (False)
+|-
+! 
+| '''alpha''': the desired level for marking sectors as significant or not; default = 0.05
+|-
+! 
+| '''show_counts''': a boolean which controls whether sector counts should be shown (True) or metric values (False = default)
+|-
+! 
+| '''is_mantel''': a boolean specifying whether the correlogram was calculated using the Mantel test (True) or not (False = default); this option does not change the visual display but is necessary for the function to interpret the input data correctly
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
