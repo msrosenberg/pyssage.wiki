@@ -1,7 +1,7 @@
 [[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_transect
 
 
-=Draw Transct=
+=Draw Transect=
 
 A simple function for producing a line graph representation of a transect.
 
