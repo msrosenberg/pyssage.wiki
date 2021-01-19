@@ -1,0 +1,30 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_transect
+
+
+=Draw Transct=
+
+A simple function for producing a line graph representation of a transect.
+
+==Example Figure==
+[[draw_transect.svg]]
+
+
+==Usage==
+```python
+draw_transect(transect: numpy.array, unit_scale: Number = 1, title: str = "", figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''transect''': a one-dimensional numpy.ndarray containing the transect
+|-
+! 
+| '''unit_scale''': a number representing the scale of each quadrat in the transect; used to rescale the values on the ''x''-axis to desired units (default = 1)
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
