@@ -1,0 +1,38 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_correlogram
+
+
+=Draw Correlogram=
+
+A function for graphing a [[pyssage.correlogram.correlogram|correlogram]].
+
+
+==Example Figures==
+[[draw_correlogram.svg]]
+
+
+==Usage==
+```python
+draw_correlogram(data: numpy.ndarray, metric_title: str = "", title: str = "", alpha: float = 0.05,
+                 is_mantel: bool = False, figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': the output values from [[pyssage.correlogram.correlogram|correlogram]]
+|-
+! 
+| '''metric_title''': a title for the autocorrelation metric; used as the label for the ''y''-axis (default = "")
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''alpha''': the desired level for marking sectors as significant or not; default = 0.05
+|-
+! 
+| '''is_mantel''': a boolean specifying whether the correlogram was calculated using the Mantel test (True) or not (False = default); this option does not change the visual display but is necessary for the function to interpret the input data correctly
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
