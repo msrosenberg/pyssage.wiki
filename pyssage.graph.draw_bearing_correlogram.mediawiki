@@ -28,5 +28,8 @@ draw_bearing_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool =
 | '''symmetric''': a boolean specifying whether the figure should be draw over the entire symmetric 360&deg; (default = True) or only over 180&deg; (False)
 |-
 ! 
+| '''alpha''': the desired level for marking points as significant or not; default = 0.05
+|-
+! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
 |}
