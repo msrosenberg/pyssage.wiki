@@ -1,0 +1,31 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_bearing
+
+
+=Draw Bearing Analysis Results=
+
+A function for graphing the results of a [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South).
+
+
+==Example Figure==
+[[draw_bearing.svg]]
+
+
+==Usage==
+```python
+draw_bearing(data: numpy.ndarray, alpha: float = 0.05, title: str = "", figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': the output values of [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]
+|-
+! 
+| '''alpha''': the desired level for marking points as significant or not; default = 0.05
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
