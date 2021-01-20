@@ -1,0 +1,38 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_quadvar_result
+
+
+=Draw Quadrat Variance Results=
+
+A function for graphing the results of any of the [[pyssage.quadvar|quadrat variance analyses]].
+
+
+==Example Figures==
+[[draw_quadvar_result.svg]]
+
+
+==Usage==
+```python
+draw_quadvar_result(quadvar: numpy.ndarray, inc_random: bool = False, title: str = "", varlabel: str = "", 
+                    randlabel: str = "", figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''quadvar''': the output values from any [[pyssage.quadvar|quadrat variance analyses]]
+|-
+! 
+| '''inc_random''': a boolean indicating whether the quadvar output includes the results of a randomization test (default = False)
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''varlabel''': an optional label for the observed variance curve to be displayed in the figure legend (default = "")
+|-
+! 
+| '''randlabel''': an optional label for the randomized variance curve to be displayed in the figure legend (default = "")
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
