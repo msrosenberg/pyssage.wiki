@@ -2,7 +2,7 @@
 
 =Anisotropy Analyses=
 
-Anisotropy analysis is the study of whether spatial pattern differs along different cardinal axes, for example, is the same pattern found along a North-South bearing as along an East-West bearing.
+Anisotropy analysis is the study of whether spatial pattern differs along different cardinal axes, for example, is the same pattern found along a North-South bearing as along an East-West bearing. This module contains stand-alone anisotropy analysis functions. Additional anisotropy analyses are included as part of the [[pyssage.correlogram|correlogram]] module
 
 {|
 |-
