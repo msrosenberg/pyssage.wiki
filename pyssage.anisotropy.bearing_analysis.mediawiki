@@ -11,11 +11,12 @@ alt="G_{ij}=D_{ij}\cos^2\left(\theta-\alpha_{ij} \right )">
 
 where ''G<sub>ij</sub>'' is the ''ij''<sup>th</sup> element of matrix '''G''', ''D<sub>ij</sub>'' is the ''ij''<sup>th</sup> element of matrix '''D''', and α<sub>''ij''</sub> is the angular bearing of points ''i'' and ''j''. If the two bearings point in the same direction (''i.e.'', θ – α<sub>''ij''</sub> = 0), the cos<sup>2</sup> will equal one; if the bearings are at right angles to each other, the cos<sup>2</sup> will equal zero. This transformation essentially weights each geographic distance by its alignment with a test direction.
 
-The correlation between '''V''' and '''G'''<sub>θ</sub> is calculated via a [[pyssage.mantel|Mantel]] test and repeated for a set of θ. The maximal correlation occurs when large distances in the data are correlated with large geographic distances between points that lie roughly in the same direction as the fixed bearing. The direction of maximal correlation indicates the most likely direction of a gradient. The significance of each Mantel correlation can be determined through the asymptotic ''t''-test or by a standard Mantel permutation test ('''not yet implemented''').
+The correlation between '''V''' and '''G'''<sub>θ</sub> is calculated via a [[pyssage.mantel|Mantel]] test and repeated for a set of θ. The maximal correlation occurs when large distances in the data are correlated with large geographic distances between points that lie roughly in the same direction as the fixed bearing. The direction of maximal correlation indicates the most likely direction of a gradient. The significance of each Mantel correlation can be determined through the asymptotic ''t''-test or by a standard Mantel permutation test.
 
 ==Usage==
 ```python
-bearing_analysis(data: numpy.ndarray, distances: numpy.ndarray, angles: numpy.ndarray, nbearings: int = 36)
+bearing_analysis(data: numpy.ndarray, distances: numpy.ndarray, angles: numpy.ndarray, nbearings: int = 36,
+                 npermutations: int = 0)
 ```
 
 {|
@@ -31,6 +32,9 @@ bearing_analysis(data: numpy.ndarray, distances: numpy.ndarray, angles: numpy.nd
 |-
 ! 
 | '''nbearings''': an integer representing the number of bearings to test; the default is 36 (''i.e.'', every 5&deg;)
+|-
+! 
+| '''nbearings''': an integer representing the number of Mantel permutation tests used to test the significance of each correlation; the default is 0
 |-
 ! Returns:
 | '''output_values''': a list of lists containing computed values from the analysis 
