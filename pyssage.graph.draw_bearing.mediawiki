@@ -3,7 +3,7 @@
 
 =Draw Bearing Analysis Results=
 
-A function for graphing the results of a [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South).
+A function for graphing the results of a [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). If the analysis was performed with matrix permutations, those ''p''-values are automatically used in the figure, otherwise the asymptotic ''t''-values are used.
 
 
 ==Example Figure==
