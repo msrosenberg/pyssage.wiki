@@ -9,6 +9,9 @@ Anisotropy analysis is the study of whether spatial pattern differs along differ
 ! Function
 ! Description
 |-
+| [[pyssage.anisotropy.angular_correlation_analysis|angular correlation analysis]]
+| Perform an angular correlation analysis
+|-
 | [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]
 | Perform a bearing analysis
 |}
