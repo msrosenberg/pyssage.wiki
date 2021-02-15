@@ -1,0 +1,66 @@
+[[pyssage]] » [[pyssage.anisotropy]] » pyssage.anisotropy.angular_correlation_analysis
+
+
+=Angular Correlation Analysis=
+
+The angular correlation analysis (Simon 1997) is a method of determining the degree of anisotropy in two-dimensional data. This method calculates the correlation between the distance between pairs points projected onto a vector in a specified direction and the difference in the values associated with those two points.
+
+If ''x<sub>i</sub>'' and ''y<sub>i</sub>'' are the coordinates of the ''i''<sup>th</sup> point and ''v<sub>i</sub>'' is the value of the variable at the same point, the correlation between the distance between the points projected onto angle θ and the absolute distance of their values can be calculated as
+
+where ''S<sub>xx</sub>'' is the sum of squares of ''x'' vs ''x'', or
+
+''S<sub>xy</sub>'' is the sum of squares of ''x'' vs ''y'', etc.
+
+This allows one to easily calculate ''r''(θ) for all values of θ. Because of the symmetric nature of the calculation, ''r''(θ) = –''r''(θ+180°). The angle with the maximum correlation can be found directly by
+
+The correlation associated with θ<sub>max</sub> is
+
+The significance of ''r''<sub>max</sub> can be determined by an ''F''-test, where
+
+with degrees of freedom 2, and ''n''-3, where ''n'' is the number of data points.
+
+Recall that the correlation is between the distance between points (projected onto a vector in a specific direction) and the difference between their values. The direction of maximum correlation will then indicate the direction at which differences in values are maximally related to the distance between the points, ''i.e.'', the direction of maximal cline. While the correlation does not have to be significant, this procedure will always find a direction of maximal correlation.
+
+==Usage==
+```python
+angular_correlation_analysis(x: numpy.ndarray, y: numpy.ndarray, v: numpy.ndarray, n_vectors: int = 360)
+```
+
+    :param n_vectors: an integer representing the number of vectors to test; default = 360 (i.e., 1° intervals)
+
+    :return: a tuple containing the maximum correlation, the angle of the maximum correlation, the F-statistic
+             for this correlation, it's significance, a list containing an output table for the tested angles,
+             and a list containing textual output for the analysis
+
+{|
+|-
+! Parameters:
+| '''x''': a one-dimensional numpy.ndarray containing the x-coordinates of the observations
+|-
+! 
+| '''y''': a one-dimensional numpy.ndarray containing the y-coordinates of the observations
+|-
+! 
+| '''v''': a one-dimensional numpy.ndarray containing the data values associated with the coordinates
+|-
+! 
+| '''n_vectors''': an integer representing the number of bearings to test; the default is 360 (''i.e.'', every 1&deg;)
+
+|-
+! Returns:
+| '''output_values''': a list of lists containing computed values from the analysis 
+|-
+!
+| '''output_values''': a list of lists containing computed values from the analysis 
+|-
+! 
+| '''output_text''': a list containing textual output from the analysis
+|}
+
+    angular_corelation_output = namedtuple("angular_correlation_output", ["r_max", "theta_max", "F", "p",
+                                                                          "output_values", "output_text"])
+
+
+
+==References==
+*     Simon, G. (1997) An angular version of spatial correlations, with exact significance tests. ''Geographical Analysis'' 29:267-278.
