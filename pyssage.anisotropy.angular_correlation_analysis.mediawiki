@@ -5,17 +5,37 @@
 
 The angular correlation analysis (Simon 1997) is a method of determining the degree of anisotropy in two-dimensional data. This method calculates the correlation between the distance between pairs points projected onto a vector in a specified direction and the difference in the values associated with those two points.
 
-If ''x<sub>i</sub>'' and ''y<sub>i</sub>'' are the coordinates of the ''i''<sup>th</sup> point and ''v<sub>i</sub>'' is the value of the variable at the same point, the correlation between the distance between the points projected onto angle θ and the absolute distance of their values can be calculated as
+If ''x<sub>i</sub>'' and ''y<sub>i</sub>'' are the coordinates of the ''i''<sup>th</sup> point and ''v<sub>i</sub>'' is the value of the variable at the same point, the correlation between the distance between the points projected onto angle/vector/bearing ''θ'' and the absolute distance of their values can be calculated as
 
-where ''S<sub>xx</sub>'' is the sum of squares of ''x'' vs ''x'', or
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Baligned%7D%0Ar%5Cleft%28%5Ctheta%5Cright%29%0A%26%3D%5Cfrac%7BS_%7Bxv%7D%5Ccos%5Ctheta+%2BS_%7Byv%7D%5Csin%5Ctheta+%7D%7B%5Csqrt%7B%5Cleft%28%5CS_%7Bxx%7Dcos%5E2%5Ctheta++%2B2+S_%7Bxy%7D%5Csin%5Ctheta%5Ccos%5Ctheta+%2BS_%7Byy%7D%5Csin%5E2%5Ctheta++%5Cright%29S_%7Bvv%7D%7D%7D+%5C%5C%0A%26%3D%5Cfrac%7BS_%7Bxv%7D%2BS_%7Byv%7D%5Ctan%5Ctheta%7D%7B%5Csqrt%7B%5Cleft%28S_%7Bxx%7D%2B2S_%7Bxy%7D%5Ctan%5Ctheta%2BS_%7Byy%7D%5Ctan%5E2%5Ctheta+%5Cright%29S_%7Bvv%7D%7D%7D%0A%5Cend%7Baligned%7D" 
+alt="\begin{aligned}
+r\left(\theta\right)
+&=\frac{S_{xv}\cos\theta +S_{yv}\sin\theta }{\sqrt{\left(\S_{xx}cos^2\theta  +2 S_{xy}\sin\theta\cos\theta +S_{yy}\sin^2\theta  \right)S_{vv}}} \\
+&=\frac{S_{xv}+S_{yv}\tan\theta}{\sqrt{\left(S_{xx}+2S_{xy}\tan\theta+S_{yy}\tan^2\theta \right)S_{vv}}}
+\end{aligned}">
 
-''S<sub>xy</sub>'' is the sum of squares of ''x'' vs ''y'', etc.
+where ''S<sub>xv</sub>'' is the sum of squares of ''x'' vs. ''v'', or
 
-This allows one to easily calculate ''r''(θ) for all values of θ. Because of the symmetric nature of the calculation, ''r''(θ) = –''r''(θ+180°). The angle with the maximum correlation can be found directly by
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+S_%7Bxv%7D+%3D+%5Csum%5Cleft%28+x_i+-+%5Coverline%7Bx%7D%5Cright%29%5Cleft%28v_i+-+%5Coverline%7Bv%7D+%5Cright%29" 
+alt="S_{xv} = \sum\left( x_i - \overline{x}\right)\left(v_i - \overline{v} \right)">,
 
-The correlation associated with θ<sub>max</sub> is
+''S<sub>xy</sub>'' is the sum of squares of ''x'' vs. ''y'', etc.
+
+This allows one to easily calculate ''r''(''θ'') for all values of ''θ''. Because of the symmetric nature of the calculation, ''r''(''θ'') = –''r''(''θ''+180°). The angle with the maximum correlation can be found directly by
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Ctheta_%7Bmax%7D%3D%5Ctan%5E%7B-1%7D%5Cleft%28%5Cfrac%7BS_%7Bxv%7DS_%7Bxy%7D-S_%7Byv%7DS_%7Bxx%7D%7D+%7BS_%7Byv%7DS_%7Bxy%7D-S_%7Bxv%7DS_%7Byy%7D%7D+%5Cright%29" 
+alt="\theta_{max}=\tan^{-1}\left(\frac{S_{xv}S_{xy}-S_{yv}S_{xx}} {S_{yv}S_{xy}-S_{xv}S_{yy}} \right)">
+
+The correlation associated with ''θ''<sub>max</sub> is
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+r_%7Bmax%7D+%3D+%5Csqrt%7B%5Cfrac%7BS_%7Bxv%7D%5E2+S_%7Byy%7D+-+2S_%7Bxv%7DS_%7Byv%7DS_%7Bxy%7D+%2B+S_%7Byv%7D%5E2+S_%7Bxx%7D+%7D%7B%5Cleft%28+S_%7Bxx%7DS_%7Byy%7D-S_%7Bxy%7D%5E2+%5Cright%29S_%7Bvv%7D%7D%7D" 
+alt="r_{max} = \sqrt{\frac{S_{xv}^2 S_{yy} - 2S_{xv}S_{yv}S_{xy} + S_{yv}^2 S_{xx} }{\left( S_{xx}S_{yy}-S_{xy}^2 \right)S_{vv}}}">.
+
 
 The significance of ''r''<sub>max</sub> can be determined by an ''F''-test, where
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+F%3D%5Cfrac%7B%5Cleft%28n-3%5Cright%29r_%7Bmax%7D%5E2%7D%7B2%5Cleft%281-r_%7Bmax%7D%5E2%5Cright%29%7D" 
+alt="F=\frac{\left(n-3\right)r_{max}^2}{2\left(1-r_{max}^2\right)}">,
 
 with degrees of freedom 2, and ''n''-3, where ''n'' is the number of data points.
 
@@ -25,12 +45,6 @@ Recall that the correlation is between the distance between points (projected on
 ```python
 angular_correlation_analysis(x: numpy.ndarray, y: numpy.ndarray, v: numpy.ndarray, n_vectors: int = 360)
 ```
-
-    :param n_vectors: an integer representing the number of vectors to test; default = 360 (i.e., 1° intervals)
-
-    :return: a tuple containing the maximum correlation, the angle of the maximum correlation, the F-statistic
-             for this correlation, it's significance, a list containing an output table for the tested angles,
-             and a list containing textual output for the analysis
 
 {|
 |-
@@ -48,7 +62,16 @@ angular_correlation_analysis(x: numpy.ndarray, y: numpy.ndarray, v: numpy.ndarra
 
 |-
 ! Returns:
-| '''output_values''': a list of lists containing computed values from the analysis 
+| '''r_max''': the maximum correlation
+|-
+!
+| '''theta_max''': the angle/bearing associated with r_max
+|-
+!
+| '''F''': the F-statistic for r_max
+|-
+!
+| '''p''': the significance of r_max
 |-
 !
 | '''output_values''': a list of lists containing computed values from the analysis 
@@ -56,11 +79,6 @@ angular_correlation_analysis(x: numpy.ndarray, y: numpy.ndarray, v: numpy.ndarra
 ! 
 | '''output_text''': a list containing textual output from the analysis
 |}
-
-    angular_corelation_output = namedtuple("angular_correlation_output", ["r_max", "theta_max", "F", "p",
-                                                                          "output_values", "output_text"])
-
-
 
 ==References==
 *     Simon, G. (1997) An angular version of spatial correlations, with exact significance tests. ''Geographical Analysis'' 29:267-278.
