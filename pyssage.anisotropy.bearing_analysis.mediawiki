@@ -34,7 +34,7 @@ bearing_analysis(data: numpy.ndarray, distances: numpy.ndarray, angles: numpy.nd
 | '''nbearings''': an integer representing the number of bearings to test; the default is 36 (''i.e.'', every 5&deg;)
 |-
 ! 
-| '''nbearings''': an integer representing the number of Mantel permutation tests used to test the significance of each correlation; the default is 0
+| '''npermutations''': an integer representing the number of Mantel permutation tests used to test the significance of each correlation; the default is 0
 |-
 ! Returns:
 | '''output_values''': a list of lists containing computed values from the analysis 
