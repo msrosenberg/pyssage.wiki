@@ -3,7 +3,7 @@
 
 =Draw Bearing Analysis Results=
 
-A function for graphing the results of a [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). If the analysis was performed with matrix permutations, those ''p''-values are automatically used in the figure, otherwise the asymptotic ''t''-values are used.
+A function for graphing the results of a [[pyssage.anisotropy.bearing_analysis|bearing_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). If the analysis was performed with matrix permutations, those ''p''-values are automatically used in the figure, otherwise the asymptotic ''t''-values are used. Traditionally these figures have been drawn in a standard coordinate system, from 0&deg; to 180&deg;. An option is available to alternatively draw the figure in polar coordinates; if this is chosen, the number of points displayed are doubled to allow it to display over a full 360&deg;.
 
 
 ==Example Figure==
@@ -25,6 +25,9 @@ draw_bearing(data: numpy.ndarray, alpha: float = 0.05, title: str = "", figoutpu
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''draw_polar''': a boolean specifying whether the graph should be drawn in polar coordinates (default = False)
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
