@@ -3,7 +3,7 @@
 
 =Draw Angular Correlation Analysis Results=
 
-A function for graphing the results of a [[pyssage.anisotropy.angular_correlation_analysis|angular_correlation_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). 
+A function for graphing the results of an [[pyssage.anisotropy.angular_correlation_analysis|angular_correlation_analysis]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). 
 
 Traditionally these figures have been drawn in using a polar coordinate system. An option is available to alternatively draw the figure in Cartesian coordinates.
 
