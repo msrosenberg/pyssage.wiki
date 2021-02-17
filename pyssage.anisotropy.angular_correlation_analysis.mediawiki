@@ -5,6 +5,12 @@
 
 The angular correlation analysis (Simon 1997) is a method of determining the degree of anisotropy in two-dimensional data. This method calculates the correlation between the distance between pairs points projected onto a vector in a specified direction and the difference in the values associated with those two points.
 
+{|
+|-
+|[[angular_cor.svg]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+|''An illustration of point projection for the angular correlation method. Points i and j are projected onto vector θ<sub>1</sub>, to produce points i' and j'. The distance between i' and j' is correlated with the absolute difference between a variable measured at points i and j. To test a different direction, the points are then projected onto θ<sub>2</sub>, to produce points i" and j", and the procedure is repeated.''
+|}
+
 If ''x<sub>i</sub>'' and ''y<sub>i</sub>'' are the coordinates of the ''i''<sup>th</sup> point and ''v<sub>i</sub>'' is the value of the variable at the same point, the correlation between the distance between the points projected onto angle/vector/bearing ''θ'' and the absolute distance of their values can be calculated as
 
 <img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cbegin%7Baligned%7D%0Ar%5Cleft%28%5Ctheta%5Cright%29%0A%26%3D%5Cfrac%7BS_%7Bxv%7D%5Ccos%5Ctheta+%2BS_%7Byv%7D%5Csin%5Ctheta+%7D%7B%5Csqrt%7B%5Cleft%28%5CS_%7Bxx%7Dcos%5E2%5Ctheta++%2B2+S_%7Bxy%7D%5Csin%5Ctheta%5Ccos%5Ctheta+%2BS_%7Byy%7D%5Csin%5E2%5Ctheta++%5Cright%29S_%7Bvv%7D%7D%7D+%5C%5C%0A%26%3D%5Cfrac%7BS_%7Bxv%7D%2BS_%7Byv%7D%5Ctan%5Ctheta%7D%7B%5Csqrt%7B%5Cleft%28S_%7Bxx%7D%2B2S_%7Bxy%7D%5Ctan%5Ctheta%2BS_%7Byy%7D%5Ctan%5E2%5Ctheta+%5Cright%29S_%7Bvv%7D%7D%7D%0A%5Cend%7Baligned%7D" 
