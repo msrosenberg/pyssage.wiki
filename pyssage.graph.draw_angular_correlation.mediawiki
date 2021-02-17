@@ -14,7 +14,8 @@ Traditionally these figures have been drawn in using a polar coordinate system. 
 
 ==Usage==
 ```python
-draw_angular_correlation(data: numpy.ndarray, title: str = "", draw_polar: bool = True, figoutput: Optional[FigOutput] = None)
+draw_angular_correlation(data: numpy.ndarray, title: str = "", draw_polar: bool = True, 
+                         figoutput: Optional[FigOutput] = None)
 ```
 
 {|
