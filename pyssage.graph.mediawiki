@@ -27,7 +27,7 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 ! Description
 |-
 | [[pyssage.graph.draw_angular_correlation|draw_angular_correlation]]
-| Graph the results of an [[pyssage.anisotropy.draw_angular_correlation|angular correlation analysis]]
+| Graph the results of an [[pyssage.anisotropy.angular_correlation_analysis|angular correlation analysis]]
 |-
 | [[pyssage.graph.draw_bearing|draw_bearing]]
 | Graph the results of a [[pyssage.anisotropy.bearing_analysis|bearing analysis]]
