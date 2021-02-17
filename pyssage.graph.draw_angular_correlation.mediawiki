@@ -9,7 +9,7 @@ Traditionally these figures have been drawn in using a polar coordinate system. 
 
 
 ==Example Figure==
-[[draw_bearing.svg]]
+[[draw_angular_cor.svg]]
 
 
 ==Usage==
