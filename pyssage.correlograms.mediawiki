@@ -2,7 +2,7 @@
 
 =Correlograms=
 
-This module contains functions to calculate both isotropic and anisotropic correlograms.
+This module contains functions to calculate both isotropic and anisotropic correlograms. All correlogram functions can use Moran's ''I'', Geary's ''c'', or the Mantel correlation as a correlogram coefficient.
 
 {|
 |-
