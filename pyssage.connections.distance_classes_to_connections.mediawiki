@@ -1,0 +1,24 @@
+[[pyssage]] » [[pyssage.connections]] » pyssage.connections.distance_classes_to_connections
+
+
+=Create a Collection of Connections from Distance Classes=
+
+This function simply takes a set of distances and a set of distance classes and creates a [[pyssage.classes.Connections|Connections]] object representing each of the classes. This is a key input into basic [[pyssage.correlograms|correlogram analysis]].
+
+==Usage==
+```python
+distance_classes_to_connections(dist_classes: numpy.ndarray, distances: numpy.ndarray)
+```
+
+{|
+|-
+! Parameters:
+| '''distances''': an ''n''&times;''n'' matrix containing distances among the ''n'' points
+|-
+! 
+| '''dist_classes''': an n x 2 matrix containing the lower and upper bounds of each distance class, this is output by the [[pyssage.distances.create_distance_classes|create_distance_classes]] function
+|-
+|-
+! Returns:
+| A list of [[pyssage.classes.Connections|Connections]] objects, one for each distance class
+|}
