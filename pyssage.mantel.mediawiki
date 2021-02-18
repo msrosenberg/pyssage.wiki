@@ -51,6 +51,9 @@ mantel(input_matrix1: numpy.ndarray, input_matrix2: numpy.ndarray, partial: list
 | '''permuted_two_p''': the two-tailed ''p''-value determined from a permutation test, if run
 |-
 !
+| '''permuted_r_list''': a list containing all of the permuted correlations, if run; the first value in the list will be the observed correlation
+|-
+!
 | '''z_score''': the standardized z-score comparing the expected and observed Mantel ''Z''
 |}
 
