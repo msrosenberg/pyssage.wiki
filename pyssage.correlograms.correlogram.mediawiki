@@ -1,0 +1,41 @@
+[[pyssage]] » [[pyssage.correlograms]] » pyssage.correlograms.correlogram
+
+
+=Correlogram Analysis=
+
+TBD
+
+
+==Usage==
+```python
+correlogram(data: numpy.ndarray, dist_class_connections: list, metric: morans_i, variance: Optional[str] = "random", 
+            permutations: int = 0):
+```
+
+{|
+|-
+! Parameters:
+| '''data''': a numpy.ndarray, data can either be a one-dimensional vector of values (for use with Moran's ''I'' and Geary's ''c'') or a square matrix containing data distance measures among the observations (for use with Mantel correlation)
+|-
+! 
+| '''dist_class_connections''': a list containing one or more [[pyssage.classes.Connections|Connections]], generally each representing a different distance class. This would commonly be generated from a distance matrix and set of distance classes by the  [[pyssage.connections.distance_classes_to_connections|distance_classes_to_connections]] function
+|-
+! 
+| '''metric''': specifies the auto-correlation function to use with the correlogram; valid values include morans_i (default), gearys_c, and mantel_correl
+|-
+! 
+| '''variance''': a string specifying the variance assumption to be used when determining significance of Moran's ''I'' or Geary's ''c''. Valid values are "random" (default), "normal", and None. This parameter is ignored for the Mantel correlogram.
+|-
+! 
+| '''permutations''': an integer representing the number of permutation tests to use to test the significance of the autocorrelation coefficients; default = 0
+
+|-
+! Returns:
+| '''output_values''': a list of lists containing computed values from the analysis 
+|-
+! 
+| '''output_text''': a list containing textual output from the analysis
+|-
+! 
+| '''permuted_values''': a list containing all of the permuted values for each autocorrelation coefficient, if a permutation test was specified
+|}
