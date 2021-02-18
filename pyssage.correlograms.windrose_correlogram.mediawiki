@@ -1,0 +1,63 @@
+[[pyssage]] » [[pyssage.correlograms]] » pyssage.correlograms.windrose_correlogram
+
+
+=Windrose Correlogram Analysis=
+
+TBD
+
+
+==Usage==
+```python
+windrose_correlogram(data: numpy.ndarray, distances: numpy.ndarray, angles: numpy.ndarray, radius_c: float, 
+                     radius_d: float, radius_e: float, segment_param: int = 4, min_pairs: int = 21, 
+                     metric=morans_i, variance: Optional[str] = "random", permutations: int = 0)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': a numpy.ndarray, data can either be a one-dimensional vector of values (for use with Moran's ''I'' and Geary's ''c'') or a square matrix containing data distance measures among the observations (for use with Mantel correlation)
+|-
+! 
+| '''distances''': a square numpy.ndarray containing distances among the observation locations
+|-
+! 
+| '''angles''': a square numpy.ndarray containing angular measures among the observations 
+|-
+! 
+| '''radius_c''': a number specifying the ''c'' value for determining sector radii (see above)
+|-
+! 
+| '''radius_d''': a number specifying the ''d'' value for determining sector radii (see above)
+|-
+! 
+| '''radius_e''': a number specifying the ''e'' value for determining sector radii (see above)
+|-
+! 
+| '''segment_param''': an integer specifying the ''a'' value for determining segments per annuli; valid values are 4 and 6 (see above); default = 4
+|-
+! 
+| '''min_pairs''': an integer specifying the minimum number of pairs of observations required in a sector to calculate a coefficient; default = 21
+|-
+! 
+| '''metric''': specifies the auto-correlation function to use with the correlogram; valid values include morans_i (default), gearys_c, and mantel_correl
+|-
+! 
+| '''variance''': a string specifying the variance assumption to be used when determining significance of Moran's ''I'' or Geary's ''c''. Valid values are "random" (default), "normal", and None. This parameter is ignored for the Mantel correlogram.
+|-
+! 
+| '''permutations''': an integer representing the number of permutation tests to use to test the significance of the autocorrelation coefficients; default = 0
+
+|-
+! Returns:
+| '''output_values''': a list of lists containing computed values from the analysis 
+|-
+! 
+| '''output_text''': a list containing textual output from the analysis
+|-
+! 
+| '''all_output''': a list containing expanded output from the analysis, used explicitly for drawing a windrose using [[pyssage.graph.draw_windrose_correlogram|draw_windrose_correlogram]]
+|-
+! 
+| '''permuted_values''': a list containing all of the permuted values for each autocorrelation coefficient, if a permutation test was specified
+|}
