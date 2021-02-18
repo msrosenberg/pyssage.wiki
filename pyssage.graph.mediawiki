@@ -33,13 +33,13 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 | Graph the results of a [[pyssage.anisotropy.bearing_analysis|bearing analysis]]
 |-
 | [[pyssage.graph.draw_bearing_correlogram|draw_bearing_correlogram]]
-| Graph the results of a [[pyssage.correlogram.bearing_correlogram|bearing correlogram analysis]]
+| Graph the results of a [[pyssage.correlograms.bearing_correlogram|bearing correlogram analysis]]
 |-
 | [[pyssage.graph.draw_connections|draw_connections]]
 | Graph the connections contained within a [[pyssage.classes.Connections|Connections]] object
 |-
 | [[pyssage.graph.draw_correlogram|draw_correlogram]]
-| Graph the results of a [[pyssage.correlogram.correlogram|correlogram analysis]]
+| Graph the results of a [[pyssage.correlograms.correlogram|correlogram analysis]]
 |-
 | [[pyssage.graph.draw_distance_class_distribution|draw_distance_class_distribution]]
 | Graph the distribution of distances with a distance class set
@@ -57,5 +57,5 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 | Graph a transect
 |-
 | [[pyssage.graph.draw_windrose_correlogram|draw_windrose_correlogram]]
-| Graph the results of a [[pyssage.correlogram.windrose_correlogram|windrose correlogram analysis]]
+| Graph the results of a [[pyssage.correlograms.windrose_correlogram|windrose correlogram analysis]]
 |}
