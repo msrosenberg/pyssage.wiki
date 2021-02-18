@@ -7,7 +7,7 @@ Function to create a well-formatted set of strings representing an output table,
 
 ==Usage==
 ```python
-create_output_table(output_text: list, table_data: list, col_headers: tuple, col_formats: tuple,
+create_output_table(output_text: list, table_data: list, col_headers: list, col_formats: list,
                     out_dec: int = OUT_DEC, sbc: int = 3)
 ```
 
@@ -20,10 +20,10 @@ create_output_table(output_text: list, table_data: list, col_headers: tuple, col
 | '''table_data''': a list of lists containing the data to appear in the table; each sublist represents a row of the table and all sublists must contain the same number of columns
 |-
 ! 
-| '''col_headers''': a tuple containing strings representing headers for each column in the table
+| '''col_headers''': a list containing strings representing headers for each column in the table
 |-
 !
-| '''col_formats''': a tuple containing basic string formatting codes, generally expected to be either just "f" or "d" or "". Minimum width will be automatically determined and decimal places for floating point numbers are controlled by '''out_dec'''
+| '''col_formats''': a list containing basic string formatting codes, generally expected to be either just "f" or "d" or "". Minimum width will be automatically determined and decimal places for floating point numbers are controlled by '''out_dec'''
 |-
 !
 | '''out_dec''': the number of decimal places to output floating point numbers in the table; all floating-point numbers in the table will be output to this same number. Default = [[pyssage.common|pyssage.common.OUT_DEC]]
