@@ -3,7 +3,62 @@
 
 =Windrose Correlogram Analysis=
 
-TBD
+This procedure calculates a directional correlogram using the method of Oden and Sokal (1986). In a normal correlogram, pairs of points are put into separate classes/bins based on the distances between them. In a windrose correlogram, those classes/bins are based on both distance and direction. For example, pairs of points that are 100 km apart with an angle between them of 90° would be placed in a separate bin from those that are 100 km apart with an angle of 35°. The most complicated part of the method is determining the cutoffs for the angles and the distances; otherwise, the calculation of the autocorrelation metric is identical to that for a normal correlogram.
+
+A windrose consists of multiple rings or annuli. Each annulus represents a specific distance interval, ''e.g.'', 0-100 km, 100-200 km, etc. The outer radius (distance) of the ''i''<sup>th</sup> annulus is determined by
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+r_i%3DCi%5E2+%2B+Di+%2B+E%0A" 
+alt="r_i=Ci^2 + Di + E
+">
+
+where C, D, and E are parameters that can be set by the user. The inner radius of the ''i''<sup>th</sup> annulus is the outer edge of the previous annulus (the first annulus has an inner radius of zero). There is currently an upper limit of 7 annuli; any distances which would fall beyond this are automatically placed in the outer annulus.
+
+After the radius has been determined, each annulus is then broken into segments or bins that represent a set of angles. The number of bins in the ''i''<sup>th</sup> annulus is determined by
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+n_i+%3D+Ai+-+2" 
+alt="n_i = Ai - 2">
+
+where A is either 4 or 6. The annulus is divided evenly among the appropriate number of segments, so the width of each segment (in degrees) is 360 / ''n<sub>i</sub>''.
+{|
+|-
+|
+| colspan="2" | ''A'' = 4
+| colspan="2" | ''A'' = 6
+|-
+| Annulus
+| <nowiki>#</nowiki> Segments
+| Width
+| <nowiki>#</nowiki> Segments
+| Width
+|-
+| 1
+| 2
+| 180&deg;
+| 4
+| 90&deg;
+|-
+| 2
+| 6
+| 60&deg;
+| 10
+| 36&deg;
+|-
+| 3
+| 10
+| 36&deg;
+| 16
+| 22.5&deg;
+|-
+| etc.
+|
+|
+|
+|
+|}
+
+Note, however, that the windrose is symmetric. Therefore, a pair that falls into a bin containing 45&deg; will also fall into a bin containing 45+180=225&deg;. The number of segments is, therefore, effectively halved.
+
+The results of the analysis can be plotted by using the [[pyssage.graph.draw_windrose_correlogram|draw_windrose_correlogram]] function, providing '''all_output''' from this function as input.
 
 
 ==Usage==
@@ -61,3 +116,6 @@ windrose_correlogram(data: numpy.ndarray, distances: numpy.ndarray, angles: nump
 ! 
 | '''permuted_values''': a list containing all of the permuted values for each autocorrelation coefficient, if a permutation test was specified
 |}
+
+==References==
+* Oden, N.L., and R.R. Sokal (1986) Directional autocorrelation: An extension of spatial correlograms to two dimensions. ''Systematic Zoology'' 35:608-617.
