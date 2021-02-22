@@ -2,6 +2,12 @@
 
 =Correlograms=
 
+One of the most common forms of spatial analysis in geography is the estimation of spatial autocorrelation using correlograms (Cliff and Ord 1973, 1981; Sokal and Oden 1978a). A correlogram consists of a series of estimated autocorrelation coefficients calculated for different spatial relationships. The two common autocorrelation coefficients are Moran's ''I'' and Geary's ''c''; the Mantel correlation can also be used to construct a correlogram for distance-based data.
+
+To compute an autocorrelation coefficient, one must choose a system of assigning weights ''w<sub>ij</sub>'' to connect the localities. Usually the weight matrix is binary, such that ''w<sub>ij</sub>'' equals 1 if there is a connection between points ''i'' and ''j'', and 0 if not. Rather than use a single set of weights to calculate an overall measure of spatial autocorrelation, one normally uses an ordered series of weights that depicts different spatial relationships among the localities. A common method is to use a series of classes representing successively larger distances (''e.g.'', 0 to 10 km, 10 to 20 km, etc.), in which a pair of points is given a weight of 1 if the distance between them is within the range of the class and a 0 otherwise. The autocorrelation coefficients are then calculated separately for each distance class. The plot of the autocorrelation coefficients against distance is known as the correlogram.
+
+The significance of individual autocorrelation coefficients can be determined from their moments (Cliff and Ord 1973, 1981; Sokal and Oden 1978a, b).
+
 This module contains functions to calculate both isotropic and anisotropic correlograms. All correlogram functions can use Moran's ''I'', Geary's ''c'', or the Mantel correlation as a correlogram coefficient.
 
 {|
@@ -18,3 +24,12 @@ This module contains functions to calculate both isotropic and anisotropic corre
 | [[pyssage.correlograms.windrose_correlogram|windrose_correlogram]]
 | Conduct an anisotropic windrose correlogram analysis
 |}
+
+==References==
+* Cliff, A.D., and J.K. Ord. 1973. ''Spatial Autocorrelation''. London: Pion.
+
+* Cliff, A.D., and J.K. Ord. 1981. ''Spatial Processes''. London: Pion.
+
+* Sokal, R.R., and N.L. Oden. 1978a. Spatial autocorrelation in biology 1. Methodology. ''Biological Journal of the Linnean Society'' 10:199-228.
+
+* Sokal, R.R., and N.L. Oden. 1978b. Spatial autocorrelation in biology 2. Some biological implications and four applications of evolutionary and ecological interest. ''Biological Journal of the Linnean Society'' 10:229-249.
