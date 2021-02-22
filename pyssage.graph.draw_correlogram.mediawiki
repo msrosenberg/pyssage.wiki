@@ -3,7 +3,7 @@
 
 =Draw Correlogram=
 
-A function for graphing a [[pyssage.correlograms.correlogram|correlogram]].
+A function for graphing a [[pyssage.correlograms.correlogram|correlogram]]. Significance determination is automatically based on the permuted p if part of the analysis, otherwise the standard p calculation.
 
 
 ==Example Figures==
