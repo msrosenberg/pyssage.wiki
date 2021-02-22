@@ -3,7 +3,7 @@
 
 =Draw Bearing Correlogram=
 
-A function for graphing a [[pyssage.correlogram.bearing_correlogram|bearing_correlogram]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South).
+A function for graphing a [[pyssage.correlograms.bearing_correlogram|bearing_correlogram]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). Significance determination is automatically based on the permuted ''p'' if part of the analysis, otherwise the standard ''p'' calculation.
 
 
 ==Example Figure==
@@ -19,7 +19,7 @@ draw_bearing_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool =
 {|
 |-
 ! Parameters:
-| '''data''': the output values of [[pyssage.correlogram.bearing_correlogram|bearing_correlogram]]
+| '''data''': the output values of [[pyssage.correlograms.bearing_correlogram|bearing_correlogram]]
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
