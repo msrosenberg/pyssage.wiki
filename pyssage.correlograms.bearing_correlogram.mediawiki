@@ -3,7 +3,14 @@
 
 =Bearing Correlogram Analysis=
 
-TBD
+The Bearing Correlogram (Rosenberg 2000) is a cross between a [[pyssage.correlograms.windrose_correlogram|windrose correlogram]] and the [[pyssage.anisotropy.bearing_analysis|bearing procedure]]. A bearing correlogram is calculated in the same manner as a normal correlogram, except that the weights are scaled to indicate direction as well as distance. Beginning with the distance classes for a normal correlogram, recall that each distance class has an associated weight matrix, '''W''', that indicates whether a pair of points falls into that class. The weight matrix is transformed into a new matrix, '''W’''', using the same algorithm of the bearing analysis. Each entry of '''W''' is multiplied by the squared cosine of the difference between a fixed bearing and that of a pair of points:
+
+<img src="https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+w_%7Bij%7D%5E%7B%5Cprime%7D+%3D+w_%7Bij%7D+%5Ccos%5E2%5Cleft%28%5Calpha_%7Bij%7D+-+%5Ctheta+%5Cright%29" 
+alt="w_{ij}^{\prime} = w_{ij} \cos^2\left(\alpha_{ij} - \theta \right)">.
+
+Pairs of points that do not fall in the distance class have an initial weight of zero and are thus unaffected by the transformation. Pairs that do fall within the distance class are down-weighted according to their lack of association with the fixed test bearing. The correlogram is calculated using the new weight matrix; this procedure is repeated for a set of fixed bearings.
+
+The results of the analysis can be plotted by using the [[pyssage.graph.draw_bearing_correlogram|draw_bearing_correlogram]] function, providing '''output_values''' from this function as input.
 
 
 ==Usage==
@@ -45,3 +52,6 @@ bearing_correlogram(data: numpy.ndarray, dist_class_connections: list, angles: n
 ! 
 | '''permuted_values''': a list containing all of the permuted values for each autocorrelation coefficient, if a permutation test was specified
 |}
+
+==References==
+* Rosenberg, M.S (2000) The bearing correlogram: A new method of analyzing directional spatial autocorrelation. ''Geographical Analysis'' 32:267-278.
