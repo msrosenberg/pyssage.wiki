@@ -3,7 +3,7 @@
 
 =Draw Bearing Correlogram=
 
-A function for graphing a [[pyssage.correlograms.windrose_correlogram|windrose_correlogram]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South).
+A function for graphing a [[pyssage.correlograms.windrose_correlogram|windrose_correlogram]]. By definition, 0&deg; represents East (right), with positive values moving counter-clockwise (''i.e.'', 90&deg; is North, 180&deg; is West and 270&deg; is South). Significance determination is automatically based on the permuted ''p'' if part of the analysis, otherwise the standard ''p'' calculation.
 
 
 ==Example Figures==
