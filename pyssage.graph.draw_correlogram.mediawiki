@@ -3,7 +3,7 @@
 
 =Draw Correlogram=
 
-A function for graphing a [[pyssage.correlogram.correlogram|correlogram]].
+A function for graphing a [[pyssage.correlograms.correlogram|correlogram]].
 
 
 ==Example Figures==
@@ -19,7 +19,7 @@ draw_correlogram(data: numpy.ndarray, metric_title: str = "", title: str = "", a
 {|
 |-
 ! Parameters:
-| '''data''': the output values from [[pyssage.correlogram.correlogram|correlogram]]
+| '''data''': the output values from [[pyssage.correlograms.correlogram|correlogram]]
 |-
 ! 
 | '''metric_title''': a title for the autocorrelation metric; used as the label for the ''y''-axis (default = "")
