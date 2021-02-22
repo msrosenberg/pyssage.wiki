@@ -26,10 +26,10 @@ This module contains functions to calculate both isotropic and anisotropic corre
 |}
 
 ==References==
-* Cliff, A.D., and J.K. Ord. 1973. ''Spatial Autocorrelation''. London: Pion.
+* Cliff, A.D., and J.K. Ord (1973) ''Spatial Autocorrelation''. London: Pion.
 
-* Cliff, A.D., and J.K. Ord. 1981. ''Spatial Processes''. London: Pion.
+* Cliff, A.D., and J.K. Ord (1981) ''Spatial Processes''. London: Pion.
 
-* Sokal, R.R., and N.L. Oden. 1978a. Spatial autocorrelation in biology 1. Methodology. ''Biological Journal of the Linnean Society'' 10:199-228.
+* Sokal, R.R., and N.L. Oden (1978a) Spatial autocorrelation in biology 1. Methodology. ''Biological Journal of the Linnean Society'' 10:199-228.
 
-* Sokal, R.R., and N.L. Oden. 1978b. Spatial autocorrelation in biology 2. Some biological implications and four applications of evolutionary and ecological interest. ''Biological Journal of the Linnean Society'' 10:229-249.
+* Sokal, R.R., and N.L. Oden (1978b) Spatial autocorrelation in biology 2. Some biological implications and four applications of evolutionary and ecological interest. ''Biological Journal of the Linnean Society'' 10:229-249.
