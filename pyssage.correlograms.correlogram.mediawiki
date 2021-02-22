@@ -3,8 +3,22 @@
 
 =Correlogram Analysis=
 
-TBD
+This function is for standard correlogram analysis. The input '''data''' can either be a one-dimensional vector of values for typical correlograms, or a matrix representing distances among data values for Mantel correlograms. The distance classes (or bins or lags) which will be used for each autocorrelation coefficient are entered as a list of one or more [[pyssage.classes.Connections|Connections]]. This can be generated from a geographic distance matrix and set of distance classes by the [[pyssage.connections.distance_classes_to_connections|distance_classes_to_connections]] function, or manually constructed. 
 
+The metric to be used is specified by function name: morans_i, gearys_c, and mantel_correl. These functions are not designed to be directly accessed. 
+
+The variance for Moran's ''I'' and Geary's ''c'' can be determined under two different assumptions:
+
+# random (default): assume that the observed data could be randomly permuted across all of the observed locations
+# normal: assume that the data comes from an infinite, normally distributed population
+
+<p>
+The random variance assumption is generally considered more realistic.
+</p><p>
+In addition, for all metrics, a permutation test can be used for determining the significance of each autocorrelation coefficient. For Moran's ''I'' and Geary's ''c'' this is conducted by randomizing the association between the observed data values and the observed locations. For the Mantel correlogram, a standard Mantel permutation test is used.
+<p>
+The results of the analysis can be plotted by using the [[pyssage.graph.draw_correlogram|draw_correlogram]] function, providing '''output_values''' from this function as input.
+</p>
 
 ==Usage==
 ```python
