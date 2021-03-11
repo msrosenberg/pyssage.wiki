@@ -3,11 +3,13 @@
 
 =Create and Draw a Histogram=
 
-This function takes an array of values and determines and displays a histogram for them, using a user-specified number of bins (parameter '''nbins'''). It is primarily meant to be used to display the distribution of results from a permutation test. An optional parameter, '''obs_value''', can be specified, which adds a point to the figure, usually meant to reflect an observed value which the user would want to be compare to the overall distribution of values. The position along the x-axis of the observed point is based on it's value; the position along the y-axis is determined relative to the top of the histogram bar/column that value would fall into, using the parameter '''obs_y_adjust''' (default = 5). The default value of 5 means the observed value is placed at a y-value 5 units above the top of the corresponding histogram bar.
+This function takes an array of values and determines and displays a histogram for them, using a user-specified number of bins (parameter '''nbins'''). It is primarily meant to be used to display the distribution of results from a permutation test.
+
+An optional parameter, '''obs_value''', can be specified, which adds a point to the figure, usually meant to reflect an observed value which the user would want to be compare to the overall distribution of values. The position along the x-axis of the observed point is based on it's value; the position along the y-axis is determined relative to the top of the histogram bar/column that value would fall into, using the parameter '''obs_y_adjust''' (default = 5). The default value of 5 means the observed value is placed at a y-value 5 units above the top of the corresponding histogram bar.
 
 
 ==Example Figure==
-[[draw_distance_class_distribution.svg]]
+[[histogram.svg]]
 
 
 ==Usage==
