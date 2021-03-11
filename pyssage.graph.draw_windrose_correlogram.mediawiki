@@ -17,7 +17,8 @@ A function for graphing a [[pyssage.correlograms.windrose_correlogram|windrose_c
 ==Usage==
 ```python
 draw_windrose_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool = True, alpha: float = 0.05,
-                          show_counts: bool = False, figoutput: Optional[FigOutput] = None)
+                          show_counts: bool = False, windrose_style: Optional[WindroseStyle] = None,
+                          figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -36,6 +37,9 @@ draw_windrose_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool 
 |-
 ! 
 | '''show_counts''': a boolean which controls whether sector counts should be shown (True) or metric values (False = default)
+|-
+! 
+| '''windrose_style''': an optional parameter of type [[pyssage.graph.WindroseStyle|WindroseStyle]] for controlling the visual style of the windrose
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
