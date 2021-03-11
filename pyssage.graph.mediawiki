@@ -45,7 +45,7 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 | Graph the distribution of distances with a distance class set
 |-
 | [[pyssage.graph.draw_histogram|draw_histogram]]
-| Draw a histogram for a distribution.
+| Create and draw a histogram for a distribution.
 |-
 | [[pyssage.graph.draw_quadvar_result|draw_quadvar_result]]
 | Graph the results of a [[pyssage.quadvar|quadrat variance analysis]]
