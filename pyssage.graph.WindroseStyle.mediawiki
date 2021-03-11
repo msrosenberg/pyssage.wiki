@@ -1,0 +1,63 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.WindroseStyle
+
+=WindroseStyle=
+
+A basic container with common parameters used to control the visual look of a windrose. 
+
+Style specifiers are those accepted and used by [https://matplotlib.org/ matplotlib].
+
+Colormaps are tables or palettes which specify a range of colors to use to represent a variety of values. Examples would include a rainbow spectrum, a grayscale vector, or a heat scale. Dozens of pre-determined heatmaps are built into matplotlib and can be used to represent variation in point values. See the [https://matplotlib.org/stable/gallery/color/colormap_reference.html#sphx-glr-gallery-color-colormap-reference-py Colormap reference gallery (@matplotlib)] for examples and more information.
+
+Colors can be specified in a wide variety of ways,  including strings representing common color names (''e.g.'', 'red', 'blue', or 'black'), strings representing hexadecimal numbers specifying particular colors (''e.g.'', '#000000', '#FFB300', or '#12A0FC'), or tuplets of three values between 0 and 1 representing proportions of red, green, and blue, respectively. See [https://matplotlib.org/stable/tutorials/colors/colors.html#sphx-glr-tutorials-colors-colors-py Specifying Colors (@matplotlib)] for more information.
+
+Line styles will generally be a string such as 'solid', 'dotted', or 'dashed'. See [https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html Linestyles gallery (@matplotlib)] for examples and options.
+
+Significant and nonsignificant sectors will both draw face colors from the specified '''colormap'''; sectors below a minimum pair count threshold have their face color specified by the '''min_face_color''' parameter.
+
+{|
+|-
+! Property
+! Description
+|-
+| colormap
+| str: The name of a colormap recognized by matplotlib (default = "bwr_r")
+|-
+| edge_color
+| color: Specifies the edge color of the significant sectors (default = "black")
+|-
+| edge_width
+| float: Specifies the thickness of the edge of the significant sectors (default = 1)
+|-
+| edge_style
+| str: Specifies the line style of the edge of the significant sectors (default = "solid")
+|-
+| alpha
+| float: A value between 0 and 1, specifying the opacity of the significant sectors, with 0 equal to transparent and 1 equal to opaque (default = 1)
+|-
+| ns_edge_color
+| color: Specifies the edge color of the nonsignificant sectors (default = "black")
+|-
+| ns_edge_width
+| float: Specifies the thickness of the edge of the nonsignificant sectors (default = 1)
+|-
+| ns_edge_style
+| str: Specifies the line style of the edge of the nonsignificant sectors (default = "solid")
+|-
+| ns_alpha
+| float: A value between 0 and 1, specifying the opacity of the nonsignificant sectors, with 0 equal to transparent and 1 equal to opaque (default = 1)
+|-
+| min_face_color
+| color: Specifies the face color of the sectors below the minimum count threshold (default = "white")
+|-
+| min_edge_color
+| color: Specifies the edge color of the sectors below the minimum count threshold (default = "black")
+|-
+| min_edge_width
+| float: Specifies the thickness of the edge of the sectors below the minimum count threshold (default = 1)
+|-
+| min_edge_style
+| str: Specifies the line style of the edge of the sectors below the minimum count threshold (default = "dashed")
+|-
+| min_alpha
+| float: A value between 0 and 1, specifying the opacity of the sectors below the minimum count threshold, with 0 equal to transparent and 1 equal to opaque (default = 1)
+|}
