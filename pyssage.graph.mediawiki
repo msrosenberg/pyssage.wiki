@@ -23,6 +23,15 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 | [[pyssage.graph.FigOutput|FigOutput]]
 | A class containing some basic common options for figure creation and output
 |-
+| [[pyssage.graph.GradientPointStyle|GradientPointStyle]]
+| A class containing some basic common options for the visual look of plotted points with a gradient color scheme
+|-
+| [[pyssage.graph.LineStyle|LineStyle]]
+| A class containing some basic common options for the visual look of plotted lines
+|-
+| [[pyssage.graph.PointStyle|PointStyle]]
+| A class containing some basic common options for the visual look of plotted points
+|-
 ! Function
 ! Description
 |-
