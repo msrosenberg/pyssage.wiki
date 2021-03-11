@@ -4,7 +4,7 @@
 
 The '''graph''' module contains sample functions for producing basic graphical representations of the results of many of the included analyses. 
 
-These are currently not meant for production level graphics and instead illustrate how one might graph the results. At this time most of the produced plots are at most minimally customizable. For custom results there are three primary options:
+These are currently not meant for production level graphics and instead illustrate how one might graph the results. While the figures are somewhat customizable with respect to things like point and line style, there are limitations to what can easily be opened up to the end-user. For fully custom results there are three primary options:
 
 * Make a copy of the appropriate graphing function and modify the code
 
