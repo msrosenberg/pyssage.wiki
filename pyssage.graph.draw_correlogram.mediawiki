@@ -13,7 +13,9 @@ A function for graphing a [[pyssage.correlograms.correlogram|correlogram]]. Sign
 ==Usage==
 ```python
 draw_correlogram(data: numpy.ndarray, metric_title: str = "", title: str = "", alpha: float = 0.05,
-                 figoutput: Optional[FigOutput] = None)
+                 sig_style: Optional[PointStyle] = None, ns_style: Optional[PointStyle] = None,
+                 line_style: Optional[LineStyle] = None, exp_style: Optional[LineStyle] = None,
+                 figoutput: Optional[FigOutput] = None):
 ```
 
 {|
@@ -29,6 +31,18 @@ draw_correlogram(data: numpy.ndarray, metric_title: str = "", title: str = "", a
 |-
 ! 
 | '''alpha''': the desired level for marking sectors as significant or not; default = 0.05
+|-
+! 
+| '''sig_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of significant autocorrelation coefficients
+|-
+! 
+| '''ns_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of nonsignificant autocorrelation coefficients
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line connecting the autocorrelation coefficients
+|-
+! 
+| '''exp_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the expected values of the autocorrelation coefficients
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
