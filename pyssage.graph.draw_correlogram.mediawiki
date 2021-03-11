@@ -15,7 +15,7 @@ A function for graphing a [[pyssage.correlograms.correlogram|correlogram]]. Sign
 draw_correlogram(data: numpy.ndarray, metric_title: str = "", title: str = "", alpha: float = 0.05,
                  sig_style: Optional[PointStyle] = None, ns_style: Optional[PointStyle] = None,
                  line_style: Optional[LineStyle] = None, exp_style: Optional[LineStyle] = None,
-                 figoutput: Optional[FigOutput] = None):
+                 figoutput: Optional[FigOutput] = None)
 ```
 
 {|
