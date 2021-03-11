@@ -11,8 +11,9 @@ A function for graphing a tessellation, including the points it was based on.
 
 ==Usage==
 ```python
-draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, ycoords: numpy.ndarray, 
-                  title: str = "", figoutput: Optional[FigOutput] = None)
+draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, ycoords: numpy.ndarray,
+                  title: str = "", point_style: Optional[PointStyle] = None, 
+                  line_style: Optional[LineStyle] = None, figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -28,6 +29,12 @@ draw_tessellation(tessellation: VoronoiTessellation, xcoords: numpy.ndarray, yco
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''point_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of the x, y points
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the lines representing the tessellation
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
