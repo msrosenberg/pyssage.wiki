@@ -12,6 +12,7 @@ A function for illustrating the relative breadth and counts of distance pairs br
 ==Usage==
 ```python
 draw_distance_class_distribution(dist_matrix: numpy.ndarray, dist_class: numpy.ndarray, title: str = "",
+                                 line_style: Optional[LineStyle] = None, drop_style: Optional[LineStyle] = None,
                                  figoutput: Optional[FigOutput] = None)
 ```
 
@@ -25,6 +26,12 @@ draw_distance_class_distribution(dist_matrix: numpy.ndarray, dist_class: numpy.n
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the cumulative distribution of distances
+|-
+! 
+| '''drop_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the boundaries of each distance class
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
