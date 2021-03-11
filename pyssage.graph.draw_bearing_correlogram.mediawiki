@@ -13,7 +13,7 @@ A function for graphing a [[pyssage.correlograms.bearing_correlogram|bearing_cor
 ==Usage==
 ```python
 draw_bearing_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool = True, alpha: float = 0.05,
-                         point_style: Optional[GradientPointStyle] = None, figoutput: Optional[FigOutput] = None):
+                         point_style: Optional[GradientPointStyle] = None, figoutput: Optional[FigOutput] = None)
 ```
 
 {|
