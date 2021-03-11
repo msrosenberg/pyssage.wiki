@@ -12,8 +12,9 @@ A function for graphing the results of any of the [[pyssage.quadvar|quadrat vari
 
 ==Usage==
 ```python
-draw_quadvar_result(quadvar: numpy.ndarray, inc_random: bool = False, title: str = "", varlabel: str = "", 
-                    randlabel: str = "", figoutput: Optional[FigOutput] = None)
+draw_quadvar_result(quadvar: numpy.ndarray, inc_random: bool = False, title: str = "",
+                        varlabel: str = "", randlabel: str = "",  line_style: Optional[LineStyle] = None,
+                        rand_style: Optional[LineStyle] = None, figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -32,6 +33,12 @@ draw_quadvar_result(quadvar: numpy.ndarray, inc_random: bool = False, title: str
 |-
 ! 
 | '''randlabel''': an optional label for the randomized variance curve to be displayed in the figure legend (default = "")
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the quadrat variance result
+|-
+! 
+| '''rand_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the results of the randomization test, if performed
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
