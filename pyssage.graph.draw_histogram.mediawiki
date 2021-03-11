@@ -38,7 +38,7 @@ draw_histogram(data: numpy.ndarray, nbins: int = 20, obs_value: Optional[Number]
 | '''obs_y_adj''': the adjustment for the vertical position of the observed value relative to the top of the histogram column which it would fall into (default = 5)
 |-
 ! 
-| '''obs_style''': an optional parameter of type [[PointStyle]] for controlling the visual style of the observed value (if shown)
+| '''obs_style''': an optional parameter of type [[pyssage.graph.PointStyle|PointStyle]] for controlling the visual style of the observed value (if shown)
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
