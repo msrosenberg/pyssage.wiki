@@ -11,7 +11,8 @@ A simple function for producing a line graph representation of a transect.
 
 ==Usage==
 ```python
-draw_transect(transect: numpy.array, unit_scale: Number = 1, title: str = "", figoutput: Optional[FigOutput] = None)
+draw_transect(transect: numpy.array, unit_scale: Number = 1, title: str = "", line_style: Optional[LineStyle] = None, 
+              figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -24,6 +25,9 @@ draw_transect(transect: numpy.array, unit_scale: Number = 1, title: str = "", fi
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the transect
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
