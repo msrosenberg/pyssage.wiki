@@ -11,8 +11,8 @@ A simple function for producing a line graph representation of a transect.
 
 ==Usage==
 ```python
-draw_transect(transect: numpy.array, unit_scale: Number = 1, title: str = "", line_style: Optional[LineStyle] = None, 
-              figoutput: Optional[FigOutput] = None)
+draw_transect(transect: numpy.array, unit_scale: Number = 1, title: str = "", 
+              line_style: Optional[LineStyle] = None, figoutput: Optional[FigOutput] = None)
 ```
 
 {|
