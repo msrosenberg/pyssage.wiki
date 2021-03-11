@@ -26,7 +26,7 @@ The '''marker''' property will usually be a string which represents one of a wid
 | int: Specifies the size of the point to be drawn (default = 30)
 |-
 | edge_width
-| int: Specifies the thickness of the edge of the point (default = 1)
+| float: Specifies the thickness of the edge of the point (default = 1)
 |-
 | marker
 | str: Specifies the shape of the point to be drawn (default = "o")
