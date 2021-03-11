@@ -12,7 +12,9 @@ A function for graphing the shortest path among a pair of points given a particu
 ==Usage==
 ```python
 draw_shortest_path(connections, xcoords: numpy.ndarray, ycoords: numpy.ndarray, trace_dict: dict,
-                   startp: int, endp: int, title: str = "", figoutput: Optional[FigOutput] = None)
+                   startp: int, endp: int, title: str = "", point_style: Optional[PointStyle] = None,
+                   line_style: Optional[LineStyle] = None, path_style: Optional[LineStyle] = None,
+                   figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -37,6 +39,15 @@ draw_shortest_path(connections, xcoords: numpy.ndarray, ycoords: numpy.ndarray, 
 |-
 ! 
 | '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''point_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of the x, y points
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the lines representing the connections
+|-
+! 
+| '''path_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the lines representing the shortest path
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
