@@ -12,7 +12,10 @@ A function for graphing the results of a [[pyssage.anisotropy.bearing_analysis|b
 
 ==Usage==
 ```python
-draw_bearing(data: numpy.ndarray, alpha: float = 0.05, title: str = "", figoutput: Optional[FigOutput] = None)
+draw_bearing(data: numpy.ndarray, alpha: float = 0.05, title: str = "", draw_polar: bool = False,
+             sig_style: Optional[PointStyle] = None, ns_style: Optional[PointStyle] = None,
+             line_style: Optional[LineStyle] = None, exp_style: Optional[LineStyle] = None,
+             figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -28,6 +31,18 @@ draw_bearing(data: numpy.ndarray, alpha: float = 0.05, title: str = "", figoutpu
 |-
 ! 
 | '''draw_polar''': a boolean specifying whether the graph should be drawn in polar coordinates (default = False)
+|-
+! 
+| '''sig_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of significant autocorrelation coefficients
+|-
+! 
+| '''ns_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of nonsignificant autocorrelation coefficients
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line connecting the autocorrelation coefficients
+|-
+! 
+| '''exp_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the expected values of the autocorrelation coefficients
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
