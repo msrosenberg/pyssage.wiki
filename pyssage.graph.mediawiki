@@ -20,6 +20,9 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 ! Class
 ! Description
 |-
+| [[pyssage.graph.BarStyle|BarStyle]]
+| A class containing some basic common options for the visual look of plotted bars and columns
+|-
 | [[pyssage.graph.FigOutput|FigOutput]]
 | A class containing some basic common options for figure creation and output
 |-
