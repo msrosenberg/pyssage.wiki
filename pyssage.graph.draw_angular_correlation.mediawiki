@@ -14,8 +14,8 @@ Traditionally these figures have been drawn in using a polar coordinate system. 
 
 ==Usage==
 ```python
-draw_angular_correlation(data: numpy.ndarray, title: str = "", draw_polar: bool = True, 
-                         figoutput: Optional[FigOutput] = None)
+draw_angular_correlation(data: numpy.ndarray, title: str = "", draw_polar: bool = True,
+                         point_style: Optional[PointStyle] = None, figoutput: Optional[FigOutput] = None)
 ```
 
 {|
@@ -28,6 +28,9 @@ draw_angular_correlation(data: numpy.ndarray, title: str = "", draw_polar: bool 
 |-
 ! 
 | '''draw_polar''': a boolean specifying whether the graph should be drawn in polar coordinates (default = True)
+|-
+! 
+| '''point_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of the points on the figure
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
