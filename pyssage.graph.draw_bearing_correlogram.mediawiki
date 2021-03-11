@@ -13,7 +13,7 @@ A function for graphing a [[pyssage.correlograms.bearing_correlogram|bearing_cor
 ==Usage==
 ```python
 draw_bearing_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool = True, alpha: float = 0.05,
-                         figoutput: Optional[FigOutput] = None)
+                         point_style: Optional[GradientPointStyle] = None, figoutput: Optional[FigOutput] = None):
 ```
 
 {|
@@ -29,6 +29,9 @@ draw_bearing_correlogram(data: numpy.ndarray, title: str = "", symmetric: bool =
 |-
 ! 
 | '''alpha''': the desired level for marking points as significant or not; default = 0.05
+|-
+! 
+| '''point_style''': an optional object of type [[pyssage.graph.GradientPointStyle|GradientPointStyle]], used to control the visualization of the autocorrelation coefficients
 |-
 ! 
 | '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
