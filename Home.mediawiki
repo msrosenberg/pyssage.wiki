@@ -1,13 +1,5 @@
-This wiki will document the basic usage of [[pyssage]], a set of Python functions for conducting spatial analyses of data, based on ''PASSaGE'' 2 (Rosenberg and Anderson 2011). The bulk of the wiki documents the various functions and how to use them.
+This wiki will document the basic usage of pyssage, a set of Python functions for conducting spatial analyses of data, based on ''PASSaGE'' 2 (Rosenberg and Anderson 2011). The bulk of the wiki documents the various functions and how to use them.
 
-==Spatial Analysis==
-
-The analysis of spatial pattern has become a fundamental part of science. When one looks around the world, spatial pattern appears to be ubiquitous; little appears random.
-
-The interest and importance of recognizing spatial pattern falls into two general categories. First, a spatial pattern is often of interest in and of itself, because it is indicative of underlying patterns such as water or nutrient supply, climate, competition, etc. Second, the presence of spatial patterning within the data violates the assumption that individual observations are independent that underlies many standard statistical tests (such as ANOVA). In this case, the spatial pattern is a nuisance, but failure to account for it may invalidate a study.
-
-Methods for analyzing spatial pattern have been developed independently in a wide variety of disciplines, including geology, ecology, geography, physics, and engineering. Many methods are quite similar, both logically and mathematically; others can be quite distinct (Dale et al. 2002). The motivation behind spatial analysis can vary widely. For example, traditionally geographers were often interested in hypothesis testing, while geologists were often interested in estimation and prediction. These led to differing philosophies of spatial analysis, even if their methods often show remarkable convergence. Biologists who study spatial patterns tend to follow the philosophy of geographers or geologists or plant ecologists (who developed their own set of methods, largely based on the point locations of plants), but rarely are familiar with more than one approach.
-
-==References==
-* Dale, M.R.T., P.M. Dixon, M.-J. Fortin, P. Legendre, D.E. Myers, and M.S. Rosenberg (2002) Conceptual and mathematical relationships among methods for spatial analysis. ''Ecography'' 25:558-577.
-* Rosenberg, M.S., and C.D. Anderson (2011) PASSaGE. Pattern Analysis, Spatial Statistics and Geographic Exegesis. Version 2. ''Methods in Ecology and Evolution'' 2(3):229–232.
+==Table of Contents==
+* [[pyssage|pyssage API]]
+* [[Tutorials]]
