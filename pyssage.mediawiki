@@ -19,7 +19,7 @@
 | Connections/Links and Tessellations
 |-
 | [[pyssage.correlograms]]
-| Correlogram Analyses
+| Correlogram/Variogram Analyses
 |-
 | [[pyssage.distances]]
 | Distance Calclulations
