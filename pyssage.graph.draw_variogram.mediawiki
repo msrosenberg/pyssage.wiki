@@ -1,0 +1,39 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_variogram
+
+
+=Draw Variogram=
+
+A function for graphing a [[pyssage.correlograms.variogram|variogram]].
+
+
+==Example Figures==
+[[draw_variogram.svg]]
+
+
+==Usage==
+```python
+draw_variogram(data: numpy.ndarray, metric_title: str = "g", title: str = "",
+               point_style: Optional[PointStyle] = None, line_style: Optional[LineStyle] = None,
+               figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': the output values from [[pyssage.correlograms.variogram|variogram]]
+|-
+! 
+| '''metric_title''': a title for the variogram metric; used as the label for the ''y''-axis (default = "g")
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''point_style''': an optional object of type [[pyssage.graph.PointStyle|PointStyle]], used to control the visualization of the variogram coefficients
+|-
+! 
+| '''line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line connecting the varigogram coefficients
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
