@@ -74,6 +74,9 @@ Use of this module requires ''matplotlib'' which serves as the underlying graphi
 | [[pyssage.graph.draw_transect|draw_transect]]
 | Graph a transect
 |-
+| [[pyssage.graph.draw_variogram|draw_variogram]]
+| Graph the results of a [[pyssage.correlograms.variogram|variogram analysis]]
+|-
 | [[pyssage.graph.draw_windrose_correlogram|draw_windrose_correlogram]]
 | Graph the results of a [[pyssage.correlograms.windrose_correlogram|windrose correlogram analysis]]
 |}
