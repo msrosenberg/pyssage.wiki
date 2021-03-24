@@ -1,0 +1,31 @@
+[[pyssage]] » [[pyssage.correlograms]] » pyssage.correlograms.variogram
+
+
+=Variogram Analysis=
+
+Strictly speaking a variogram is not a correlogram, although the differences are fairly subtle. Variogram analysis does not traditionally include significance testing, rather the shape of the figure is more important than probability. Mathematically, a variogram (more formally a semivariogram) is simply an unstandardized version of Geary's ''c'' (or in reverse, a Geary's ''c'' correlogram is a standardized semivariogram).
+
+The requirements for a variogram are largely identical to those of a [[pyssage.correlograms.correlogram|correlogram]], with the simplicity that there are only two parameters as metric specification and those that relate to significance determination are not necessary.
+<p>
+The results of the analysis can be plotted by using the [[pyssage.graph.draw_variogram|draw_variogram]] function, providing '''output_values''' from this function as input.
+</p>
+
+==Usage==
+```python
+variogram(data: numpy.ndarray, dist_class_connections: list)
+```
+
+{|
+|-
+! Parameters:
+| '''data''': a numpy.ndarray, data can either be a one-dimensional vector of values (for use with Moran's ''I'' and Geary's ''c'') or a square matrix containing data distance measures among the observations (for use with Mantel correlation)
+|-
+! 
+| '''dist_class_connections''': a list containing one or more [[pyssage.classes.Connections|Connections]], generally each representing a different distance class. This would commonly be generated from a distance matrix and set of distance classes by the  [[pyssage.connections.distance_classes_to_connections|distance_classes_to_connections]] function
+|-
+! Returns:
+| '''output_values''': a list of lists containing computed values from the analysis 
+|-
+! 
+| '''output_text''': a list containing textual output from the analysis
+|}
