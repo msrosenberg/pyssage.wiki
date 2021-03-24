@@ -21,6 +21,9 @@ This module contains functions to calculate both isotropic and anisotropic corre
 | [[pyssage.correlograms.correlogram|correlogram]]
 | Conduct an isotropic correlogram analysis
 |-
+| [[pyssage.correlograms.variogram|variogram]]
+| Conduct a variogram analysis
+|-
 | [[pyssage.correlograms.windrose_correlogram|windrose_correlogram]]
 | Conduct an anisotropic windrose correlogram analysis
 |}
