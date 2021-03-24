@@ -35,6 +35,9 @@
 |-
 | [[pyssage.utils]]
 | Utilities
+|-
+| [[pyssage.wavelets]]
+| Wavelet Analysis
 |}
 
 ==External Dependencies==
