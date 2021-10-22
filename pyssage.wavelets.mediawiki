@@ -1,6 +1,6 @@
 [[pyssage]] » pyssage.wavelets
 
-=Wavelet Analyses=
+=Wavelets=
 
 Wavelet analysis is similar to many of the [[pyssage.quadvar|quadrat variance methods]], although in some ways it is much more flexible. Wavelets have been heavily studied in mathematics and engineering for signal analysis and data compression, but have had more limited use in biology (Bradshaw and Spies 1992; Bradshaw and McIntosh 1994; Dale and Mah 1998; Nakken 1999).
 
