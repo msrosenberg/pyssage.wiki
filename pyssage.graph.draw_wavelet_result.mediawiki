@@ -1,0 +1,71 @@
+[[pyssage]] » [[pyssage.graph]] » pyssage.graph.draw_wavelet_result
+
+
+=Draw Wavelet Analysis Results=
+
+A function for graphing the results of a [[pyssage.wavelet.wavelet_analysis|wavelet analysis]]. Wavelet analyses produce three outputs: W (variance x scale x position), V (variance x scale), and P (variance x position). This function can plot each of these individually, in pairs, or all three together (default), leading to seven possible graphical outputs and layouts. The function expects all three output from the [[pyssage.wavelet.wavelet_analysis|wavelet analysis]] function to be provided as inputs, even if only a subset are being drawn.
+
+
+==Example Figures==
+[[draw_wavelet_vwp.svg]]
+[[draw_wavelet_vw.svg]]
+[[draw_wavelet_vp.svg]]
+[[draw_wavelet_wp.svg]]
+[[draw_wavelet_v.svg]]
+[[draw_wavelet_p.svg]]
+[[draw_wavelet_w.svg]]
+
+
+==Usage==
+```python
+draw_wavelet_result(v_matrix, p_matrix, w_matrix, inc_positional_var: bool = True, inc_scale_var: bool = True,
+                    inc_scale_x_pos: bool = True, inc_random: bool = False, title: str = "",
+                    scale_line_style: Optional[LineStyle] = None, pos_line_style: Optional[LineStyle] = None,
+                    w_colormap: str = "inferno", rand_scale_line_style: Optional[LineStyle] = None,
+                    rand_pos_line_style: Optional[LineStyle] = None, figoutput: Optional[FigOutput] = None)
+```
+
+{|
+|-
+! Parameters:
+| '''v_matrix''': the v_output from a [[pyssage.wavelets.wavelet_analysis|wavelet_analysis]]
+|-
+! 
+| '''p_matrix''': the p_output from a [[pyssage.wavelets.wavelet_analysis|wavelet_analysis]]
+|-
+! 
+| '''w_matrix''': the w_output from a [[pyssage.wavelets.wavelet_analysis|wavelet_analysis]]
+|-
+! 
+| '''inc_positional_var''': a boolean indicating whether to include the positional variance (P) in the figure (default = True)
+|-
+! 
+| '''inc_scale_var''': a boolean indicating whether to include the scalar variance (V) in the figure (default = True)
+|-
+! 
+| '''inc_scale_x_pos''': a boolean indicating whether to include the scale x positional variance (W) in the figure (default = True)
+|-
+! 
+| '''inc_random''': a boolean indicating whether the wavelet output includes the results of a randomization test (default = False)
+|-
+! 
+| '''title''': a title to display above the figure (default = "")
+|-
+! 
+| '''scale_line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the variance x scale result
+|-
+! 
+| '''pos_line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the position x scale result
+|-
+!
+| '''w_colormap''': str: The name of a colormap recognized by matplotlib (default = "inferno"), used to control the appearance of the scale x position variance surface
+|-
+! 
+| '''rand_scale_line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the randomized variance x scale result
+|-
+! 
+| '''rand_pos_line_style''': an optional object of type [[pyssage.graph.LineStyle|LineStyle]], used to control the visualization of the line representing the randomized variance x scale result
+|-
+! 
+| '''figoutput''': an optional object of type [[pyssage.graph.FigOutput|FigOutput]], used to control certain aspects of the figure output such as size and whether to display to screen or save to file
+|}
