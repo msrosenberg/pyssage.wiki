@@ -3,7 +3,7 @@
 
 =Check for a Square Matrix=
 
-Utility function to confirm that an input numpy.ndarray is two-dimensional and square. Returns the length of one size of the square if true, otherwise function raises an error.
+Utility function to confirm that an input numpy.ndarray is two-dimensional and square. Returns the length of one side of the square if true, otherwise function raises an error.
 
 
 ==Usage==
