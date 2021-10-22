@@ -7,12 +7,19 @@ A function for graphing the results of a [[pyssage.wavelet.wavelet_analysis|wave
 
 
 ==Example Figures==
+===Variance x Scale, Variance x Scale x Position, and Variance x Position===
 [[draw_wavelet_vwp.svg]]
+===Variance x Scale and Variance x Scale x Position===
 [[draw_wavelet_vw.svg]]
+===Variance x Scale x Position and Variance x Position===
 [[draw_wavelet_vp.svg]]
+===Variance x Scale and Variance x Position===
 [[draw_wavelet_wp.svg]]
+===Variance x Scale only===
 [[draw_wavelet_v.svg]]
+===Variance x Position only===
 [[draw_wavelet_p.svg]]
+===Variance x Scale x Position only===
 [[draw_wavelet_w.svg]]
 
 
