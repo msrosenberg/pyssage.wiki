@@ -11,7 +11,7 @@ The Mantel module only has a single public function:
 
 ==Usage==
 ```python
-mantel(input_matrix1: numpy.ndarray, input_matrix2: numpy.ndarray, partial: list,  permutations: int = 0, 
+mantel(input_matrix1: numpy.ndarray, input_matrix2: numpy.ndarray, partial: list, permutations: int = 0, 
        tail: str = "both")
 ```
 
